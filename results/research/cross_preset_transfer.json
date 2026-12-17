@@ -1,0 +1,158 @@
+{
+  "LithoUNet (Universal)": {
+    "SEM PMMA/Si": {
+      "zero_shot_iou": 0.9903808236122131,
+      "refine5_iou": 0.9952222108075713,
+      "core_nm": 1.1,
+      "halo_nm": 13.0,
+      "fraction": 0.18
+    },
+    "SEM HSQ/Si": {
+      "zero_shot_iou": 0.9965681433677673,
+      "refine5_iou": 0.9994302996249894,
+      "core_nm": 0.85,
+      "halo_nm": 15,
+      "fraction": 0.22
+    },
+    "STEM PMMA/Si": {
+      "zero_shot_iou": 0.9984226226806641,
+      "refine5_iou": 0.9997320622687881,
+      "core_nm": 0.65,
+      "halo_nm": 18,
+      "fraction": 0.09
+    },
+    "STEM HSQ/Si": {
+      "zero_shot_iou": 0.9989022016525269,
+      "refine5_iou": 0.9997320622687881,
+      "core_nm": 0.55,
+      "halo_nm": 20,
+      "fraction": 0.11
+    },
+    "v2_seed2026_zero_shot": {
+      "lines": {
+        "planned_iou": 1.0,
+        "virtual_iou": 1.0,
+        "rmse": 0.011811233048626073
+      },
+      "dots": {
+        "planned_iou": 1.0,
+        "virtual_iou": 1.0,
+        "rmse": 0.008265824250411249
+      },
+      "rings": {
+        "planned_iou": 0.847394540942928,
+        "virtual_iou": 0.8438661710037175,
+        "rmse": 0.0181813420633432
+      },
+      "bowtie": {
+        "planned_iou": 0.9898534385569335,
+        "virtual_iou": 0.9887260428410372,
+        "rmse": 0.01868796826357981
+      }
+    }
+  },
+  "UnrolledILT-6 (Universal)": {
+    "SEM PMMA/Si": {
+      "zero_shot_iou": 0.9941268563270569,
+      "refine5_iou": 0.9966612301695231,
+      "core_nm": 1.1,
+      "halo_nm": 13.0,
+      "fraction": 0.18
+    },
+    "SEM HSQ/Si": {
+      "zero_shot_iou": 0.9992557168006897,
+      "refine5_iou": 0.9997320622687881,
+      "core_nm": 0.85,
+      "halo_nm": 15,
+      "fraction": 0.22
+    },
+    "STEM PMMA/Si": {
+      "zero_shot_iou": 0.9998114109039307,
+      "refine5_iou": 0.9998459547127673,
+      "core_nm": 0.65,
+      "halo_nm": 18,
+      "fraction": 0.09
+    },
+    "STEM HSQ/Si": {
+      "zero_shot_iou": 0.999965488910675,
+      "refine5_iou": 1.0,
+      "core_nm": 0.55,
+      "halo_nm": 20,
+      "fraction": 0.11
+    },
+    "v2_seed2026_zero_shot": {
+      "lines": {
+        "planned_iou": 1.0,
+        "virtual_iou": 1.0,
+        "rmse": 0.01352995128152285
+      },
+      "dots": {
+        "planned_iou": 1.0,
+        "virtual_iou": 1.0,
+        "rmse": 0.008116910770408227
+      },
+      "rings": {
+        "planned_iou": 0.8183990442054958,
+        "virtual_iou": 0.8240963855421687,
+        "rmse": 0.020621074318532096
+      },
+      "bowtie": {
+        "planned_iou": 0.9977401129943503,
+        "virtual_iou": 0.9966101694915255,
+        "rmse": 0.01485809195176724
+      }
+    }
+  },
+  "UnrolledILT-6 (Univ Robust)": {
+    "SEM PMMA/Si": {
+      "zero_shot_iou": 0.9593637585639954,
+      "refine5_iou": 0.9437707248477611,
+      "core_nm": 1.1,
+      "halo_nm": 13.0,
+      "fraction": 0.18
+    },
+    "SEM HSQ/Si": {
+      "zero_shot_iou": 0.9885904788970947,
+      "refine5_iou": 0.9927142492166292,
+      "core_nm": 0.85,
+      "halo_nm": 15,
+      "fraction": 0.22
+    },
+    "STEM PMMA/Si": {
+      "zero_shot_iou": 0.9993303418159485,
+      "refine5_iou": 0.9997320622687881,
+      "core_nm": 0.65,
+      "halo_nm": 18,
+      "fraction": 0.09
+    },
+    "STEM HSQ/Si": {
+      "zero_shot_iou": 0.9997321367263794,
+      "refine5_iou": 0.9998062440528513,
+      "core_nm": 0.55,
+      "halo_nm": 20,
+      "fraction": 0.11
+    },
+    "v2_seed2026_zero_shot": {
+      "lines": {
+        "planned_iou": 1.0,
+        "virtual_iou": 1.0,
+        "rmse": 0.013786027396163908
+      },
+      "dots": {
+        "planned_iou": 0.9193548387096774,
+        "virtual_iou": 0.9193548387096774,
+        "rmse": 0.010576099370785498
+      },
+      "rings": {
+        "planned_iou": 0.5495495495495496,
+        "virtual_iou": 0.55,
+        "rmse": 0.019396577319222758
+      },
+      "bowtie": {
+        "planned_iou": 0.9876404494382023,
+        "virtual_iou": 0.9876404494382023,
+        "rmse": 0.0137493434871261
+      }
+    }
+  }
+}

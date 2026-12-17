@@ -1,0 +1,468 @@
+{
+  "llm": [
+    [
+      {
+        "family": "lines",
+        "seed": 41001,
+        "action": "wide",
+        "iou": 0.42152872003618275,
+        "missed": 680,
+        "excess": 599,
+        "write_us": 739.24,
+        "fit": {
+          "dx": 4,
+          "dy": -2,
+          "gain": 0.9461543570382821,
+          "core": 1.0439062435588358
+        }
+      },
+      {
+        "family": "lines",
+        "seed": 41001,
+        "action": "wide",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 779.66
+      }
+    ],
+    [
+      {
+        "family": "dots",
+        "seed": 41002,
+        "action": "wide",
+        "iou": 0.21418439716312057,
+        "missed": 80,
+        "excess": 474,
+        "write_us": 407.19,
+        "fit": {
+          "dx": 3,
+          "dy": 1,
+          "gain": 1.128827190881629,
+          "core": 0.9736558999599312
+        }
+      },
+      {
+        "family": "dots",
+        "seed": 41002,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 340.3
+      }
+    ],
+    [
+      {
+        "family": "rings",
+        "seed": 41003,
+        "action": "wide",
+        "iou": 0.5333333333333333,
+        "missed": 556,
+        "excess": 963,
+        "write_us": 613.12,
+        "fit": {
+          "dx": 4,
+          "dy": -3,
+          "gain": 1.0168336421588853,
+          "core": 1.2257014932543508
+        }
+      },
+      {
+        "family": "rings",
+        "seed": 41003,
+        "action": "qao",
+        "iou": 0.9960732984293194,
+        "missed": 9,
+        "excess": 0,
+        "write_us": 699.69
+      },
+      {
+        "family": "rings",
+        "seed": 41003,
+        "action": "wide",
+        "iou": 0.9631823952602624,
+        "missed": 16,
+        "excess": 71,
+        "write_us": 609.73
+      }
+    ],
+    [
+      {
+        "family": "bowtie",
+        "seed": 41004,
+        "action": "wide",
+        "iou": 0.6748971193415638,
+        "missed": 222,
+        "excess": 94,
+        "write_us": 292.41,
+        "fit": {
+          "dx": 4,
+          "dy": 1,
+          "gain": 0.851440731530025,
+          "core": 1.1425853931365657
+        }
+      },
+      {
+        "family": "bowtie",
+        "seed": 41004,
+        "action": "medium",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 390.38
+      }
+    ],
+    [
+      {
+        "family": "lines",
+        "seed": 41005,
+        "action": "wide",
+        "iou": 0.4968722073279714,
+        "missed": 326,
+        "excess": 237,
+        "write_us": 544.06,
+        "fit": {
+          "dx": 3,
+          "dy": 0,
+          "gain": 1.0805967365558873,
+          "core": 1.3235085780649638
+        }
+      },
+      {
+        "family": "lines",
+        "seed": 41005,
+        "action": "wide",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 527.45
+      }
+    ],
+    [
+      {
+        "family": "dots",
+        "seed": 41006,
+        "action": "wide",
+        "iou": 0.2620967741935484,
+        "missed": 451,
+        "excess": 98,
+        "write_us": 457.15,
+        "fit": {
+          "dx": 4,
+          "dy": -3,
+          "gain": 0.85859400871734,
+          "core": 1.2621375836013453
+        }
+      },
+      {
+        "family": "dots",
+        "seed": 41006,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 575.72
+      }
+    ],
+    [
+      {
+        "family": "rings",
+        "seed": 41007,
+        "action": "wide",
+        "iou": 0.15052508751458576,
+        "missed": 1382,
+        "excess": 74,
+        "write_us": 543.11,
+        "fit": {
+          "dx": 0,
+          "dy": -2,
+          "gain": 0.887226806082269,
+          "core": 1.167954133964865
+        }
+      },
+      {
+        "family": "rings",
+        "seed": 41007,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 657.72
+      }
+    ],
+    [
+      {
+        "family": "bowtie",
+        "seed": 41008,
+        "action": "wide",
+        "iou": 0.7376387487386479,
+        "missed": 130,
+        "excess": 130,
+        "write_us": 285.51,
+        "fit": {
+          "dx": 0,
+          "dy": -1,
+          "gain": 1.0003830011476391,
+          "core": 1.1445242752655642
+        }
+      },
+      {
+        "family": "bowtie",
+        "seed": 41008,
+        "action": "medium",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 349.91
+      }
+    ]
+  ],
+  "decisions": [
+    {
+      "actions": [
+        "wide",
+        "qao",
+        "qao",
+        "medium",
+        "wide",
+        "qao",
+        "qao",
+        "medium"
+      ],
+      "reason": "Apply fitted drift, gain and blur throughout. Keep a wide margin for displaced lines, use a smaller margin around bowtie tips, and optimize ticks directly for dot and ring arrays with large residual counts."
+    },
+    {
+      "actions": [
+        "accept",
+        "accept",
+        "wide",
+        "accept",
+        "accept",
+        "accept",
+        "accept",
+        "accept"
+      ],
+      "reason": "Seven virtual masks are exact. The remaining ring has nine misses and no extra pixels. Test a wider margin for additional exposure headroom and retain the best measured plan."
+    }
+  ],
+  "fixed": [
+    [
+      {
+        "family": "lines",
+        "seed": 41001,
+        "action": "wide",
+        "iou": 0.42152872003618275,
+        "missed": 680,
+        "excess": 599,
+        "write_us": 739.24,
+        "fit": {
+          "dx": 4,
+          "dy": -2,
+          "gain": 0.9461543570382821,
+          "core": 1.0439062435588358
+        }
+      },
+      {
+        "family": "lines",
+        "seed": 41001,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 778.63
+      }
+    ],
+    [
+      {
+        "family": "dots",
+        "seed": 41002,
+        "action": "wide",
+        "iou": 0.21418439716312057,
+        "missed": 80,
+        "excess": 474,
+        "write_us": 407.19,
+        "fit": {
+          "dx": 3,
+          "dy": 1,
+          "gain": 1.128827190881629,
+          "core": 0.9736558999599312
+        }
+      },
+      {
+        "family": "dots",
+        "seed": 41002,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 340.3
+      }
+    ],
+    [
+      {
+        "family": "rings",
+        "seed": 41003,
+        "action": "wide",
+        "iou": 0.5333333333333333,
+        "missed": 556,
+        "excess": 963,
+        "write_us": 613.12,
+        "fit": {
+          "dx": 4,
+          "dy": -3,
+          "gain": 1.0168336421588853,
+          "core": 1.2257014932543508
+        }
+      },
+      {
+        "family": "rings",
+        "seed": 41003,
+        "action": "qao",
+        "iou": 0.9960732984293194,
+        "missed": 9,
+        "excess": 0,
+        "write_us": 699.69
+      },
+      {
+        "family": "rings",
+        "seed": 41003,
+        "action": "narrow",
+        "iou": 0.9709201388888888,
+        "missed": 55,
+        "excess": 12,
+        "write_us": 894.2
+      }
+    ],
+    [
+      {
+        "family": "bowtie",
+        "seed": 41004,
+        "action": "wide",
+        "iou": 0.6748971193415638,
+        "missed": 222,
+        "excess": 94,
+        "write_us": 292.41,
+        "fit": {
+          "dx": 4,
+          "dy": 1,
+          "gain": 0.851440731530025,
+          "core": 1.1425853931365657
+        }
+      },
+      {
+        "family": "bowtie",
+        "seed": 41004,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 313.22
+      }
+    ],
+    [
+      {
+        "family": "lines",
+        "seed": 41005,
+        "action": "wide",
+        "iou": 0.4968722073279714,
+        "missed": 326,
+        "excess": 237,
+        "write_us": 544.06,
+        "fit": {
+          "dx": 3,
+          "dy": 0,
+          "gain": 1.0805967365558873,
+          "core": 1.3235085780649638
+        }
+      },
+      {
+        "family": "lines",
+        "seed": 41005,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 438.92
+      }
+    ],
+    [
+      {
+        "family": "dots",
+        "seed": 41006,
+        "action": "wide",
+        "iou": 0.2620967741935484,
+        "missed": 451,
+        "excess": 98,
+        "write_us": 457.15,
+        "fit": {
+          "dx": 4,
+          "dy": -3,
+          "gain": 0.85859400871734,
+          "core": 1.2621375836013453
+        }
+      },
+      {
+        "family": "dots",
+        "seed": 41006,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 575.72
+      }
+    ],
+    [
+      {
+        "family": "rings",
+        "seed": 41007,
+        "action": "wide",
+        "iou": 0.15052508751458576,
+        "missed": 1382,
+        "excess": 74,
+        "write_us": 543.11,
+        "fit": {
+          "dx": 0,
+          "dy": -2,
+          "gain": 0.887226806082269,
+          "core": 1.167954133964865
+        }
+      },
+      {
+        "family": "rings",
+        "seed": 41007,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 657.72
+      }
+    ],
+    [
+      {
+        "family": "bowtie",
+        "seed": 41008,
+        "action": "wide",
+        "iou": 0.7376387487386479,
+        "missed": 130,
+        "excess": 130,
+        "write_us": 285.51,
+        "fit": {
+          "dx": 0,
+          "dy": -1,
+          "gain": 1.0003830011476391,
+          "core": 1.1445242752655642
+        }
+      },
+      {
+        "family": "bowtie",
+        "seed": 41008,
+        "action": "qao",
+        "iou": 1.0,
+        "missed": 0,
+        "excess": 0,
+        "write_us": 269.32
+      }
+    ]
+  ]
+}

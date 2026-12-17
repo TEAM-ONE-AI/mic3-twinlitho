@@ -1,0 +1,1153 @@
+method,family,seed,shift,IoU
+UnrolledILT-6 (Diff-Physics),lines,10000,0,0.96875
+UnrolledILT-6 (Diff-Physics),lines,10001,0,0.9673748103186647
+UnrolledILT-6 (Diff-Physics),lines,10002,0,0.9616395165528113
+UnrolledILT-6 (Diff-Physics),lines,10003,0,0.8282286075149984
+UnrolledILT-6 (Diff-Physics),lines,10004,0,0.9686861810755616
+UnrolledILT-6 (Diff-Physics),lines,10005,0,0.96875
+UnrolledILT-6 (Diff-Physics),dots,10000,0,0.6482593037214885
+UnrolledILT-6 (Diff-Physics),dots,10001,0,0.45714285714285713
+UnrolledILT-6 (Diff-Physics),dots,10002,0,0.6398559423769508
+UnrolledILT-6 (Diff-Physics),dots,10003,0,0.7374371859296482
+UnrolledILT-6 (Diff-Physics),dots,10004,0,0.5938069216757741
+UnrolledILT-6 (Diff-Physics),dots,10005,0,0.7446428571428572
+UnrolledILT-6 (Diff-Physics),rings,10000,0,0.6512672441450112
+UnrolledILT-6 (Diff-Physics),rings,10001,0,0.6185
+UnrolledILT-6 (Diff-Physics),rings,10002,0,0.689286944540131
+UnrolledILT-6 (Diff-Physics),rings,10003,0,0.8015267175572519
+UnrolledILT-6 (Diff-Physics),rings,10004,0,0.6267241379310344
+UnrolledILT-6 (Diff-Physics),rings,10005,0,0.6959876543209876
+UnrolledILT-6 (Diff-Physics),lines,10000,1,0.6762749445676275
+UnrolledILT-6 (Diff-Physics),lines,10001,1,0.583941605839416
+UnrolledILT-6 (Diff-Physics),lines,10002,1,0.6756756756756757
+UnrolledILT-6 (Diff-Physics),lines,10003,1,0.747051114023591
+UnrolledILT-6 (Diff-Physics),lines,10004,1,0.61
+UnrolledILT-6 (Diff-Physics),lines,10005,1,0.7422566371681416
+UnrolledILT-6 (Diff-Physics),dots,10000,1,0.36489151873767256
+UnrolledILT-6 (Diff-Physics),dots,10001,1,0.19073083778966132
+UnrolledILT-6 (Diff-Physics),dots,10002,1,0.36191425722831505
+UnrolledILT-6 (Diff-Physics),dots,10003,1,0.4913841022790439
+UnrolledILT-6 (Diff-Physics),dots,10004,1,0.2741046831955923
+UnrolledILT-6 (Diff-Physics),dots,10005,1,0.49455676516329705
+UnrolledILT-6 (Diff-Physics),rings,10000,1,0.5001610305958132
+UnrolledILT-6 (Diff-Physics),rings,10001,1,0.36041568256967405
+UnrolledILT-6 (Diff-Physics),rings,10002,1,0.5813064628214037
+UnrolledILT-6 (Diff-Physics),rings,10003,1,0.6887417218543046
+UnrolledILT-6 (Diff-Physics),rings,10004,1,0.41670199236964817
+UnrolledILT-6 (Diff-Physics),rings,10005,1,0.5236068111455109
+UnrolledILT-6 (Diff-Physics),lines,10000,2,0.6762749445676275
+UnrolledILT-6 (Diff-Physics),lines,10001,2,0.583941605839416
+UnrolledILT-6 (Diff-Physics),lines,10002,2,0.6756756756756757
+UnrolledILT-6 (Diff-Physics),lines,10003,2,0.747051114023591
+UnrolledILT-6 (Diff-Physics),lines,10004,2,0.61
+UnrolledILT-6 (Diff-Physics),lines,10005,2,0.7422566371681416
+UnrolledILT-6 (Diff-Physics),dots,10000,2,0.36551724137931035
+UnrolledILT-6 (Diff-Physics),dots,10001,2,0.1855123674911661
+UnrolledILT-6 (Diff-Physics),dots,10002,2,0.35984095427435386
+UnrolledILT-6 (Diff-Physics),dots,10003,2,0.4933481152993348
+UnrolledILT-6 (Diff-Physics),dots,10004,2,0.2833562585969739
+UnrolledILT-6 (Diff-Physics),dots,10005,2,0.4922360248447205
+UnrolledILT-6 (Diff-Physics),rings,10000,2,0.47357992073976224
+UnrolledILT-6 (Diff-Physics),rings,10001,2,0.3648269410664172
+UnrolledILT-6 (Diff-Physics),rings,10002,2,0.5321199143468951
+UnrolledILT-6 (Diff-Physics),rings,10003,2,0.6844284925455549
+UnrolledILT-6 (Diff-Physics),rings,10004,2,0.4132478632478632
+UnrolledILT-6 (Diff-Physics),rings,10005,2,0.511798839458414
+UnrolledILT-6 (Diff-Physics),lines,10000,3,0.4891089108910891
+UnrolledILT-6 (Diff-Physics),lines,10001,3,0.32537960954446854
+UnrolledILT-6 (Diff-Physics),lines,10002,3,0.48893360160965793
+UnrolledILT-6 (Diff-Physics),lines,10003,3,0.6077481840193705
+UnrolledILT-6 (Diff-Physics),lines,10004,3,0.38461538461538464
+UnrolledILT-6 (Diff-Physics),lines,10005,3,0.5985736118186449
+UnrolledILT-6 (Diff-Physics),dots,10000,3,0.3094425483503982
+UnrolledILT-6 (Diff-Physics),dots,10001,3,0.020348837209302327
+UnrolledILT-6 (Diff-Physics),dots,10002,3,0.3135198135198135
+UnrolledILT-6 (Diff-Physics),dots,10003,3,0.4813979706877114
+UnrolledILT-6 (Diff-Physics),dots,10004,3,0.1378026070763501
+UnrolledILT-6 (Diff-Physics),dots,10005,3,0.47217806041335453
+UnrolledILT-6 (Diff-Physics),rings,10000,3,0.5
+UnrolledILT-6 (Diff-Physics),rings,10001,3,0.2559214326978625
+UnrolledILT-6 (Diff-Physics),rings,10002,3,0.5710155402963498
+UnrolledILT-6 (Diff-Physics),rings,10003,3,0.693069306930693
+UnrolledILT-6 (Diff-Physics),rings,10004,3,0.3688719657306045
+UnrolledILT-6 (Diff-Physics),rings,10005,3,0.5418641390205371
+UnrolledILT-6 (Diff-Physics),lines,10000,4,0.4681692368525109
+UnrolledILT-6 (Diff-Physics),lines,10001,4,0.33814432989690724
+UnrolledILT-6 (Diff-Physics),lines,10002,4,0.4555510036870135
+UnrolledILT-6 (Diff-Physics),lines,10003,4,0.5606546854942234
+UnrolledILT-6 (Diff-Physics),lines,10004,4,0.37446403049070986
+UnrolledILT-6 (Diff-Physics),lines,10005,4,0.5649809679173464
+UnrolledILT-6 (Diff-Physics),dots,10000,4,0.25327102803738316
+UnrolledILT-6 (Diff-Physics),dots,10001,4,0.1077943615257048
+UnrolledILT-6 (Diff-Physics),dots,10002,4,0.25501432664756446
+UnrolledILT-6 (Diff-Physics),dots,10003,4,0.3745837957824639
+UnrolledILT-6 (Diff-Physics),dots,10004,4,0.178117048346056
+UnrolledILT-6 (Diff-Physics),dots,10005,4,0.37597503900156004
+UnrolledILT-6 (Diff-Physics),rings,10000,4,0.22974910394265233
+UnrolledILT-6 (Diff-Physics),rings,10001,4,0.15269461077844312
+UnrolledILT-6 (Diff-Physics),rings,10002,4,0.20852713178294574
+UnrolledILT-6 (Diff-Physics),rings,10003,4,0.3672398717575051
+UnrolledILT-6 (Diff-Physics),rings,10004,4,0.1773049645390071
+UnrolledILT-6 (Diff-Physics),rings,10005,4,0.35677393722685735
+UnrolledILT-6 (Diff-Physics),lines,10000,5,0.6975169300225733
+UnrolledILT-6 (Diff-Physics),lines,10001,5,0.6012422360248447
+UnrolledILT-6 (Diff-Physics),lines,10002,5,0.6972477064220184
+UnrolledILT-6 (Diff-Physics),lines,10003,5,0.7712570856952318
+UnrolledILT-6 (Diff-Physics),lines,10004,5,0.6287492925863045
+UnrolledILT-6 (Diff-Physics),lines,10005,5,0.7658975801913337
+UnrolledILT-6 (Diff-Physics),dots,10000,5,0.5050251256281407
+UnrolledILT-6 (Diff-Physics),dots,10001,5,0.20234604105571846
+UnrolledILT-6 (Diff-Physics),dots,10002,5,0.49232736572890023
+UnrolledILT-6 (Diff-Physics),dots,10003,5,0.6369230769230769
+UnrolledILT-6 (Diff-Physics),dots,10004,5,0.3435700575815739
+UnrolledILT-6 (Diff-Physics),dots,10005,5,0.6419965576592083
+UnrolledILT-6 (Diff-Physics),rings,10000,5,0.6076451496574108
+UnrolledILT-6 (Diff-Physics),rings,10001,5,0.46482260974143114
+UnrolledILT-6 (Diff-Physics),rings,10002,5,0.6656671664167916
+UnrolledILT-6 (Diff-Physics),rings,10003,5,0.7688266199649737
+UnrolledILT-6 (Diff-Physics),rings,10004,5,0.5444330949948928
+UnrolledILT-6 (Diff-Physics),rings,10005,5,0.6633081444164568
+UnrolledILT-6 (Diff-Physics),lines,10000,6,0.4780952380952381
+UnrolledILT-6 (Diff-Physics),lines,10001,6,0.34307304785894205
+UnrolledILT-6 (Diff-Physics),lines,10002,6,0.47775628626692457
+UnrolledILT-6 (Diff-Physics),lines,10003,6,0.5900293255131965
+UnrolledILT-6 (Diff-Physics),lines,10004,6,0.37988826815642457
+UnrolledILT-6 (Diff-Physics),lines,10005,6,0.5816377171215881
+UnrolledILT-6 (Diff-Physics),dots,10000,6,0.2750210260723297
+UnrolledILT-6 (Diff-Physics),dots,10001,6,0.1352112676056338
+UnrolledILT-6 (Diff-Physics),dots,10002,6,0.28369384359401
+UnrolledILT-6 (Diff-Physics),dots,10003,6,0.40559097596861204
+UnrolledILT-6 (Diff-Physics),dots,10004,6,0.1876355748373102
+UnrolledILT-6 (Diff-Physics),dots,10005,6,0.40599455040871935
+UnrolledILT-6 (Diff-Physics),rings,10000,6,0.47545504688361834
+UnrolledILT-6 (Diff-Physics),rings,10001,6,0.31528189910979226
+UnrolledILT-6 (Diff-Physics),rings,10002,6,0.5403822441430333
+UnrolledILT-6 (Diff-Physics),rings,10003,6,0.652957603452653
+UnrolledILT-6 (Diff-Physics),rings,10004,6,0.3622291021671827
+UnrolledILT-6 (Diff-Physics),rings,10005,6,0.4551656920077973
+UnrolledILT-6 (Diff-Physics),lines,10000,7,0.6723534558180227
+UnrolledILT-6 (Diff-Physics),lines,10001,7,0.5815899581589958
+UnrolledILT-6 (Diff-Physics),lines,10002,7,0.6742525658188309
+UnrolledILT-6 (Diff-Physics),lines,10003,7,0.7478799739073712
+UnrolledILT-6 (Diff-Physics),lines,10004,7,0.6072210065645515
+UnrolledILT-6 (Diff-Physics),lines,10005,7,0.7393675027262814
+UnrolledILT-6 (Diff-Physics),dots,10000,7,0.3691148775894539
+UnrolledILT-6 (Diff-Physics),dots,10001,7,0.23587570621468926
+UnrolledILT-6 (Diff-Physics),dots,10002,7,0.3755958055290753
+UnrolledILT-6 (Diff-Physics),dots,10003,7,0.49036873968079253
+UnrolledILT-6 (Diff-Physics),dots,10004,7,0.3070388349514563
+UnrolledILT-6 (Diff-Physics),dots,10005,7,0.49537037037037035
+UnrolledILT-6 (Diff-Physics),rings,10000,7,0.44329228775113416
+UnrolledILT-6 (Diff-Physics),rings,10001,7,0.3562966213251426
+UnrolledILT-6 (Diff-Physics),rings,10002,7,0.47285464098073554
+UnrolledILT-6 (Diff-Physics),rings,10003,7,0.5697511881464915
+UnrolledILT-6 (Diff-Physics),rings,10004,7,0.39829821717990277
+UnrolledILT-6 (Diff-Physics),rings,10005,7,0.48586309523809523
+UnrolledILT-6 (Diff-Physics),lines,10000,8,0.9685863874345549
+UnrolledILT-6 (Diff-Physics),lines,10001,8,0.9673748103186647
+UnrolledILT-6 (Diff-Physics),lines,10002,8,0.9680851063829787
+UnrolledILT-6 (Diff-Physics),lines,10003,8,0.9662962962962963
+UnrolledILT-6 (Diff-Physics),lines,10004,8,0.9672578444747613
+UnrolledILT-6 (Diff-Physics),lines,10005,8,0.9668542839274546
+UnrolledILT-6 (Diff-Physics),dots,10000,8,0.6495619524405507
+UnrolledILT-6 (Diff-Physics),dots,10001,8,0.5207373271889401
+UnrolledILT-6 (Diff-Physics),dots,10002,8,0.6219974715549936
+UnrolledILT-6 (Diff-Physics),dots,10003,8,0.7116564417177914
+UnrolledILT-6 (Diff-Physics),dots,10004,8,0.6059544658493871
+UnrolledILT-6 (Diff-Physics),dots,10005,8,0.7323135755258127
+UnrolledILT-6 (Diff-Physics),rings,10000,8,0.55125284738041
+UnrolledILT-6 (Diff-Physics),rings,10001,8,0.5010224948875256
+UnrolledILT-6 (Diff-Physics),rings,10002,8,0.5403992395437263
+UnrolledILT-6 (Diff-Physics),rings,10003,8,0.6407205982324949
+UnrolledILT-6 (Diff-Physics),rings,10004,8,0.5468473777253977
+UnrolledILT-6 (Diff-Physics),rings,10005,8,0.686952288218111
+UnrolledILT-6 (Diff-Physics),lines,10000,9,0.7408874801901744
+UnrolledILT-6 (Diff-Physics),lines,10001,9,0.9644208932626798
+UnrolledILT-6 (Diff-Physics),lines,10002,9,0.7371794871794872
+UnrolledILT-6 (Diff-Physics),lines,10003,9,0.7950721153846154
+UnrolledILT-6 (Diff-Physics),lines,10004,9,0.9634146341463414
+UnrolledILT-6 (Diff-Physics),lines,10005,9,0.7946110828673106
+UnrolledILT-6 (Diff-Physics),dots,10000,9,0.6498194945848376
+UnrolledILT-6 (Diff-Physics),dots,10001,9,0.3485714285714286
+UnrolledILT-6 (Diff-Physics),dots,10002,9,0.6398559423769508
+UnrolledILT-6 (Diff-Physics),dots,10003,9,0.7303834808259587
+UnrolledILT-6 (Diff-Physics),dots,10004,9,0.5849056603773585
+UnrolledILT-6 (Diff-Physics),dots,10005,9,0.7444633730834753
+UnrolledILT-6 (Diff-Physics),rings,10000,9,0.6269649334945586
+UnrolledILT-6 (Diff-Physics),rings,10001,9,0.5420363329108576
+UnrolledILT-6 (Diff-Physics),rings,10002,9,0.6246115599751398
+UnrolledILT-6 (Diff-Physics),rings,10003,9,0.7591651056997591
+UnrolledILT-6 (Diff-Physics),rings,10004,9,0.5597667638483965
+UnrolledILT-6 (Diff-Physics),rings,10005,9,0.6619920891765552
+UnrolledILT-6 (Diff-Physics),lines,10000,10,0.4765625
+UnrolledILT-6 (Diff-Physics),lines,10001,10,0.3395061728395062
+UnrolledILT-6 (Diff-Physics),lines,10002,10,0.47619047619047616
+UnrolledILT-6 (Diff-Physics),lines,10003,10,0.5906921241050119
+UnrolledILT-6 (Diff-Physics),lines,10004,10,0.37672209026128267
+UnrolledILT-6 (Diff-Physics),lines,10005,10,0.5821195379206429
+UnrolledILT-6 (Diff-Physics),dots,10000,10,0.26494940202391903
+UnrolledILT-6 (Diff-Physics),dots,10001,10,0.1040268456375839
+UnrolledILT-6 (Diff-Physics),dots,10002,10,0.27069767441860465
+UnrolledILT-6 (Diff-Physics),dots,10003,10,0.38860103626943004
+UnrolledILT-6 (Diff-Physics),dots,10004,10,0.17879948914431673
+UnrolledILT-6 (Diff-Physics),dots,10005,10,0.3965014577259475
+UnrolledILT-6 (Diff-Physics),rings,10000,10,0.37074085651766175
+UnrolledILT-6 (Diff-Physics),rings,10001,10,0.2530228392297358
+UnrolledILT-6 (Diff-Physics),rings,10002,10,0.44660525417946095
+UnrolledILT-6 (Diff-Physics),rings,10003,10,0.6352403975288745
+UnrolledILT-6 (Diff-Physics),rings,10004,10,0.29043969342476805
+UnrolledILT-6 (Diff-Physics),rings,10005,10,0.42719881744271987
+UnrolledILT-6 (Diff-Physics),lines,10000,11,0.695067264573991
+UnrolledILT-6 (Diff-Physics),lines,10001,11,0.5995085995085995
+UnrolledILT-6 (Diff-Physics),lines,10002,11,0.6947608200455581
+UnrolledILT-6 (Diff-Physics),lines,10003,11,0.7690776376907764
+UnrolledILT-6 (Diff-Physics),lines,10004,11,0.6262626262626263
+UnrolledILT-6 (Diff-Physics),lines,10005,11,0.7637178051511758
+UnrolledILT-6 (Diff-Physics),dots,10000,11,0.5364758698092031
+UnrolledILT-6 (Diff-Physics),dots,10001,11,0.38396624472573837
+UnrolledILT-6 (Diff-Physics),dots,10002,11,0.5469988674971688
+UnrolledILT-6 (Diff-Physics),dots,10003,11,0.6349206349206349
+UnrolledILT-6 (Diff-Physics),dots,10004,11,0.44583987441130296
+UnrolledILT-6 (Diff-Physics),dots,10005,11,0.6391752577319587
+UnrolledILT-6 (Diff-Physics),rings,10000,11,0.587890625
+UnrolledILT-6 (Diff-Physics),rings,10001,11,0.4935747663551402
+UnrolledILT-6 (Diff-Physics),rings,10002,11,0.6235931638182576
+UnrolledILT-6 (Diff-Physics),rings,10003,11,0.7146747352496218
+UnrolledILT-6 (Diff-Physics),rings,10004,11,0.5461460446247465
+UnrolledILT-6 (Diff-Physics),rings,10005,11,0.6513761467889908
+UnrolledILT-6 (Diff-Physics),lines,10000,12,0.4891089108910891
+UnrolledILT-6 (Diff-Physics),lines,10001,12,0.32432432432432434
+UnrolledILT-6 (Diff-Physics),lines,10002,12,0.48893360160965793
+UnrolledILT-6 (Diff-Physics),lines,10003,12,0.6077481840193705
+UnrolledILT-6 (Diff-Physics),lines,10004,12,0.3832769453842436
+UnrolledILT-6 (Diff-Physics),lines,10005,12,0.5985736118186449
+UnrolledILT-6 (Diff-Physics),dots,10000,12,0.32441471571906355
+UnrolledILT-6 (Diff-Physics),dots,10001,12,0.1554524361948956
+UnrolledILT-6 (Diff-Physics),dots,10002,12,0.3265073947667804
+UnrolledILT-6 (Diff-Physics),dots,10003,12,0.4666666666666667
+UnrolledILT-6 (Diff-Physics),dots,10004,12,0.25287356321839083
+UnrolledILT-6 (Diff-Physics),dots,10005,12,0.46114864864864863
+UnrolledILT-6 (Diff-Physics),rings,10000,12,0.26269408308854386
+UnrolledILT-6 (Diff-Physics),rings,10001,12,0.05551883674818242
+UnrolledILT-6 (Diff-Physics),rings,10002,12,0.1697854860794158
+UnrolledILT-6 (Diff-Physics),rings,10003,12,0.4494556765163297
+UnrolledILT-6 (Diff-Physics),rings,10004,12,0.20831084727468968
+UnrolledILT-6 (Diff-Physics),rings,10005,12,0.4569772625947392
+UnrolledILT-6 (Diff-Physics),lines,10000,13,0.9359104781281791
+UnrolledILT-6 (Diff-Physics),lines,10001,13,0.9375
+UnrolledILT-6 (Diff-Physics),lines,10002,13,0.9225280326197758
+UnrolledILT-6 (Diff-Physics),lines,10003,13,0.9246159342622365
+UnrolledILT-6 (Diff-Physics),lines,10004,13,0.9384615384615385
+UnrolledILT-6 (Diff-Physics),lines,10005,13,0.9378843788437884
+UnrolledILT-6 (Diff-Physics),dots,10000,13,0.4086345381526104
+UnrolledILT-6 (Diff-Physics),dots,10001,13,0.23933209647495363
+UnrolledILT-6 (Diff-Physics),dots,10002,13,0.3941532258064516
+UnrolledILT-6 (Diff-Physics),dots,10003,13,0.5365720524017468
+UnrolledILT-6 (Diff-Physics),dots,10004,13,0.3483309143686502
+UnrolledILT-6 (Diff-Physics),dots,10005,13,0.5423728813559322
+UnrolledILT-6 (Diff-Physics),rings,10000,13,0.57138526826311
+UnrolledILT-6 (Diff-Physics),rings,10001,13,0.44439617723718505
+UnrolledILT-6 (Diff-Physics),rings,10002,13,0.6219794769943727
+UnrolledILT-6 (Diff-Physics),rings,10003,13,0.7300380228136882
+UnrolledILT-6 (Diff-Physics),rings,10004,13,0.4766899766899767
+UnrolledILT-6 (Diff-Physics),rings,10005,13,0.5862445414847162
+UnrolledILT-6 (Diff-Physics),lines,10000,14,0.4756
+UnrolledILT-6 (Diff-Physics),lines,10001,14,0.2717258261933905
+UnrolledILT-6 (Diff-Physics),lines,10002,14,0.47462444173771823
+UnrolledILT-6 (Diff-Physics),lines,10003,14,0.5941941336558815
+UnrolledILT-6 (Diff-Physics),lines,10004,14,0.32630469161834474
+UnrolledILT-6 (Diff-Physics),lines,10005,14,0.5855397148676171
+UnrolledILT-6 (Diff-Physics),dots,10000,14,0.17261219792865362
+UnrolledILT-6 (Diff-Physics),dots,10001,14,0.0
+UnrolledILT-6 (Diff-Physics),dots,10002,14,0.17050691244239632
+UnrolledILT-6 (Diff-Physics),dots,10003,14,0.37032777458309374
+UnrolledILT-6 (Diff-Physics),dots,10004,14,0.05128205128205128
+UnrolledILT-6 (Diff-Physics),dots,10005,14,0.36187399030694667
+UnrolledILT-6 (Diff-Physics),rings,10000,14,0.011142061281337047
+UnrolledILT-6 (Diff-Physics),rings,10001,14,0.0
+UnrolledILT-6 (Diff-Physics),rings,10002,14,0.0009685230024213075
+UnrolledILT-6 (Diff-Physics),rings,10003,14,0.42637091805298827
+UnrolledILT-6 (Diff-Physics),rings,10004,14,0.0012453300124533001
+UnrolledILT-6 (Diff-Physics),rings,10005,14,0.39598778892280856
+UnrolledILT-6 (Diff-Physics),lines,10000,15,0.6984198645598194
+UnrolledILT-6 (Diff-Physics),lines,10001,15,0.601983880967142
+UnrolledILT-6 (Diff-Physics),lines,10002,15,0.6977064220183486
+UnrolledILT-6 (Diff-Physics),lines,10003,15,0.7712570856952318
+UnrolledILT-6 (Diff-Physics),lines,10004,15,0.6287492925863045
+UnrolledILT-6 (Diff-Physics),lines,10005,15,0.7628923766816144
+UnrolledILT-6 (Diff-Physics),dots,10000,15,0.5430539609644087
+UnrolledILT-6 (Diff-Physics),dots,10001,15,0.36363636363636365
+UnrolledILT-6 (Diff-Physics),dots,10002,15,0.5378346915017462
+UnrolledILT-6 (Diff-Physics),dots,10003,15,0.6307977736549165
+UnrolledILT-6 (Diff-Physics),dots,10004,15,0.46308724832214765
+UnrolledILT-6 (Diff-Physics),dots,10005,15,0.648695652173913
+UnrolledILT-6 (Diff-Physics),rings,10000,15,0.5660757453666398
+UnrolledILT-6 (Diff-Physics),rings,10001,15,0.46606606606606604
+UnrolledILT-6 (Diff-Physics),rings,10002,15,0.6080666374397194
+UnrolledILT-6 (Diff-Physics),rings,10003,15,0.7034990791896869
+UnrolledILT-6 (Diff-Physics),rings,10004,15,0.5378590078328982
+UnrolledILT-6 (Diff-Physics),rings,10005,15,0.6516952884191985
+LithoUNet (Robust Max),lines,10000,0,0.7459677419354839
+LithoUNet (Robust Max),lines,10001,0,0.72484366117112
+LithoUNet (Robust Max),lines,10002,0,0.7431604736627194
+LithoUNet (Robust Max),lines,10003,0,0.7987230161143205
+LithoUNet (Robust Max),lines,10004,0,0.7258805513016845
+LithoUNet (Robust Max),lines,10005,0,0.7982501286670097
+LithoUNet (Robust Max),dots,10000,0,0.6685649202733486
+LithoUNet (Robust Max),dots,10001,0,0.5104895104895105
+LithoUNet (Robust Max),dots,10002,0,0.6595982142857143
+LithoUNet (Robust Max),dots,10003,0,0.7266099635479951
+LithoUNet (Robust Max),dots,10004,0,0.6013745704467354
+LithoUNet (Robust Max),dots,10005,0,0.7456445993031359
+LithoUNet (Robust Max),rings,10000,0,0.6394097755917615
+LithoUNet (Robust Max),rings,10001,0,0.5640487190256195
+LithoUNet (Robust Max),rings,10002,0,0.6915983606557377
+LithoUNet (Robust Max),rings,10003,0,0.7755873615987038
+LithoUNet (Robust Max),rings,10004,0,0.5821578345406023
+LithoUNet (Robust Max),rings,10005,0,0.6711359404096834
+LithoUNet (Robust Max),lines,10000,1,0.6785714285714286
+LithoUNet (Robust Max),lines,10001,1,0.583941605839416
+LithoUNet (Robust Max),lines,10002,1,0.6780045351473923
+LithoUNet (Robust Max),lines,10003,1,0.7490945011524531
+LithoUNet (Robust Max),lines,10004,1,0.61
+LithoUNet (Robust Max),lines,10005,1,0.7443023902167871
+LithoUNet (Robust Max),dots,10000,1,0.3699906803355079
+LithoUNet (Robust Max),dots,10001,1,0.19326241134751773
+LithoUNet (Robust Max),dots,10002,1,0.385981308411215
+LithoUNet (Robust Max),dots,10003,1,0.4894423389279913
+LithoUNet (Robust Max),dots,10004,1,0.27456258411843876
+LithoUNet (Robust Max),dots,10005,1,0.49022556390977445
+LithoUNet (Robust Max),rings,10000,1,0.5286564359536486
+LithoUNet (Robust Max),rings,10001,1,0.40828402366863903
+LithoUNet (Robust Max),rings,10002,1,0.5834482758620689
+LithoUNet (Robust Max),rings,10003,1,0.7042214912280702
+LithoUNet (Robust Max),rings,10004,1,0.4483695652173913
+LithoUNet (Robust Max),rings,10005,1,0.5526802218114603
+LithoUNet (Robust Max),lines,10000,2,0.6785714285714286
+LithoUNet (Robust Max),lines,10001,2,0.5844471445929527
+LithoUNet (Robust Max),lines,10002,2,0.6780045351473923
+LithoUNet (Robust Max),lines,10003,2,0.7490945011524531
+LithoUNet (Robust Max),lines,10004,2,0.610648918469218
+LithoUNet (Robust Max),lines,10005,2,0.7443023902167871
+LithoUNet (Robust Max),dots,10000,2,0.37570093457943926
+LithoUNet (Robust Max),dots,10001,2,0.195578231292517
+LithoUNet (Robust Max),dots,10002,2,0.36934441366574333
+LithoUNet (Robust Max),dots,10003,2,0.48727666486193827
+LithoUNet (Robust Max),dots,10004,2,0.28737113402061853
+LithoUNet (Robust Max),dots,10005,2,0.49096385542168675
+LithoUNet (Robust Max),rings,10000,2,0.5152390118703882
+LithoUNet (Robust Max),rings,10001,2,0.4075970977379428
+LithoUNet (Robust Max),rings,10002,2,0.5835065835065835
+LithoUNet (Robust Max),rings,10003,2,0.6998346196251378
+LithoUNet (Robust Max),rings,10004,2,0.44675019577133906
+LithoUNet (Robust Max),rings,10005,2,0.5414179104477612
+LithoUNet (Robust Max),lines,10000,3,0.5160437901094753
+LithoUNet (Robust Max),lines,10001,3,0.34718569174118885
+LithoUNet (Robust Max),lines,10002,3,0.5298037763791188
+LithoUNet (Robust Max),lines,10003,3,0.6335877862595419
+LithoUNet (Robust Max),lines,10004,3,0.38461538461538464
+LithoUNet (Robust Max),lines,10005,3,0.6041351487644983
+LithoUNet (Robust Max),dots,10000,3,0.35418768920282545
+LithoUNet (Robust Max),dots,10001,3,0.07506702412868632
+LithoUNet (Robust Max),dots,10002,3,0.3595617529880478
+LithoUNet (Robust Max),dots,10003,3,0.4887176664832141
+LithoUNet (Robust Max),dots,10004,3,0.24573378839590443
+LithoUNet (Robust Max),dots,10005,3,0.5015290519877675
+LithoUNet (Robust Max),rings,10000,3,0.5388291517323776
+LithoUNet (Robust Max),rings,10001,3,0.40664961636828645
+LithoUNet (Robust Max),rings,10002,3,0.5973044049967127
+LithoUNet (Robust Max),rings,10003,3,0.7044257112750263
+LithoUNet (Robust Max),rings,10004,3,0.45133772780147347
+LithoUNet (Robust Max),rings,10005,3,0.5664309639002605
+LithoUNet (Robust Max),lines,10000,4,0.4774066797642436
+LithoUNet (Robust Max),lines,10001,4,0.3395252837977296
+LithoUNet (Robust Max),lines,10002,4,0.47704590818363274
+LithoUNet (Robust Max),lines,10003,4,0.5954106280193237
+LithoUNet (Robust Max),lines,10004,4,0.37690839694656486
+LithoUNet (Robust Max),lines,10005,4,0.5832492431886983
+LithoUNet (Robust Max),dots,10000,4,0.2664233576642336
+LithoUNet (Robust Max),dots,10001,4,0.10945273631840796
+LithoUNet (Robust Max),dots,10002,4,0.2699724517906336
+LithoUNet (Robust Max),dots,10003,4,0.38544474393531
+LithoUNet (Robust Max),dots,10004,4,0.17440401505646172
+LithoUNet (Robust Max),dots,10005,4,0.39589442815249265
+LithoUNet (Robust Max),rings,10000,4,0.3948854201262039
+LithoUNet (Robust Max),rings,10001,4,0.30368098159509205
+LithoUNet (Robust Max),rings,10002,4,0.4138058324104836
+LithoUNet (Robust Max),rings,10003,4,0.5925719072884669
+LithoUNet (Robust Max),rings,10004,4,0.34267153877385303
+LithoUNet (Robust Max),rings,10005,4,0.40369088811995385
+LithoUNet (Robust Max),lines,10000,5,0.6983769161406672
+LithoUNet (Robust Max),lines,10001,5,0.6012422360248447
+LithoUNet (Robust Max),lines,10002,5,0.731655290102389
+LithoUNet (Robust Max),lines,10003,5,0.7733683174811413
+LithoUNet (Robust Max),lines,10004,5,0.6287492925863045
+LithoUNet (Robust Max),lines,10005,5,0.7666480134303302
+LithoUNet (Robust Max),dots,10000,5,0.535195530726257
+LithoUNet (Robust Max),dots,10001,5,0.2884097035040431
+LithoUNet (Robust Max),dots,10002,5,0.553932584269663
+LithoUNet (Robust Max),dots,10003,5,0.6426858513189448
+LithoUNet (Robust Max),dots,10004,5,0.44763513513513514
+LithoUNet (Robust Max),dots,10005,5,0.6270627062706271
+LithoUNet (Robust Max),rings,10000,5,0.6215786123488224
+LithoUNet (Robust Max),rings,10001,5,0.5316868592730661
+LithoUNet (Robust Max),rings,10002,5,0.6644389729159339
+LithoUNet (Robust Max),rings,10003,5,0.7546448087431694
+LithoUNet (Robust Max),rings,10004,5,0.5681913554343265
+LithoUNet (Robust Max),rings,10005,5,0.6362934362934363
+LithoUNet (Robust Max),lines,10000,6,0.5289804469273743
+LithoUNet (Robust Max),lines,10001,6,0.42452412571934484
+LithoUNet (Robust Max),lines,10002,6,0.5315602836879433
+LithoUNet (Robust Max),lines,10003,6,0.5977686435701702
+LithoUNet (Robust Max),lines,10004,6,0.45368072787427627
+LithoUNet (Robust Max),lines,10005,6,0.5885262116716122
+LithoUNet (Robust Max),dots,10000,6,0.30238095238095236
+LithoUNet (Robust Max),dots,10001,6,0.1524966261808367
+LithoUNet (Robust Max),dots,10002,6,0.2906050955414013
+LithoUNet (Robust Max),dots,10003,6,0.4164237123420797
+LithoUNet (Robust Max),dots,10004,6,0.20591341077085534
+LithoUNet (Robust Max),dots,10005,6,0.42760487144790255
+LithoUNet (Robust Max),rings,10000,6,0.47910060536177573
+LithoUNet (Robust Max),rings,10001,6,0.3478576615831518
+LithoUNet (Robust Max),rings,10002,6,0.5260498894853174
+LithoUNet (Robust Max),rings,10003,6,0.652867060941116
+LithoUNet (Robust Max),rings,10004,6,0.3894230769230769
+LithoUNet (Robust Max),rings,10005,6,0.5120240480961924
+LithoUNet (Robust Max),lines,10000,7,0.6762749445676275
+LithoUNet (Robust Max),lines,10001,7,0.5871394230769231
+LithoUNet (Robust Max),lines,10002,7,0.6756756756756757
+LithoUNet (Robust Max),lines,10003,7,0.7479461058166283
+LithoUNet (Robust Max),lines,10004,7,0.6133480419194705
+LithoUNet (Robust Max),lines,10005,7,0.7422566371681416
+LithoUNet (Robust Max),dots,10000,7,0.37861524978089395
+LithoUNet (Robust Max),dots,10001,7,0.2454160789844852
+LithoUNet (Robust Max),dots,10002,7,0.38099467140319715
+LithoUNet (Robust Max),dots,10003,7,0.4913232104121475
+LithoUNet (Robust Max),dots,10004,7,0.3
+LithoUNet (Robust Max),dots,10005,7,0.5
+LithoUNet (Robust Max),rings,10000,7,0.49801455989410987
+LithoUNet (Robust Max),rings,10001,7,0.40238704177323104
+LithoUNet (Robust Max),rings,10002,7,0.5278985507246376
+LithoUNet (Robust Max),rings,10003,7,0.6848347924315166
+LithoUNet (Robust Max),rings,10004,7,0.43618290258449305
+LithoUNet (Robust Max),rings,10005,7,0.5207860922146637
+LithoUNet (Robust Max),lines,10000,8,0.9685863874345549
+LithoUNet (Robust Max),lines,10001,8,0.9687738004569688
+LithoUNet (Robust Max),lines,10002,8,0.9680851063829787
+LithoUNet (Robust Max),lines,10003,8,0.9681363467951093
+LithoUNet (Robust Max),lines,10004,8,0.9685362517099864
+LithoUNet (Robust Max),lines,10005,8,0.9686323713927227
+LithoUNet (Robust Max),dots,10000,8,0.6465005931198102
+LithoUNet (Robust Max),dots,10001,8,0.5252293577981652
+LithoUNet (Robust Max),dots,10002,8,0.6444708680142688
+LithoUNet (Robust Max),dots,10003,8,0.7234600262123198
+LithoUNet (Robust Max),dots,10004,8,0.6082474226804123
+LithoUNet (Robust Max),dots,10005,8,0.7310469314079422
+LithoUNet (Robust Max),rings,10000,8,0.6820492764958936
+LithoUNet (Robust Max),rings,10001,8,0.6077377753895755
+LithoUNet (Robust Max),rings,10002,8,0.7309688581314879
+LithoUNet (Robust Max),rings,10003,8,0.8236586131157829
+LithoUNet (Robust Max),rings,10004,8,0.6377025036818851
+LithoUNet (Robust Max),rings,10005,8,0.7298689138576779
+LithoUNet (Robust Max),lines,10000,9,0.7394084732214229
+LithoUNet (Robust Max),lines,10001,9,0.718556119571348
+LithoUNet (Robust Max),lines,10002,9,0.7412814274128142
+LithoUNet (Robust Max),lines,10003,9,0.7954271961492179
+LithoUNet (Robust Max),lines,10004,9,0.6936585365853658
+LithoUNet (Robust Max),lines,10005,9,0.7937881873727087
+LithoUNet (Robust Max),dots,10000,9,0.6662883087400681
+LithoUNet (Robust Max),dots,10001,9,0.49264705882352944
+LithoUNet (Robust Max),dots,10002,9,0.658965896589659
+LithoUNet (Robust Max),dots,10003,9,0.7166197183098592
+LithoUNet (Robust Max),dots,10004,9,0.6020942408376964
+LithoUNet (Robust Max),dots,10005,9,0.7252032520325203
+LithoUNet (Robust Max),rings,10000,9,0.6083956296722254
+LithoUNet (Robust Max),rings,10001,9,0.5111027474595409
+LithoUNet (Robust Max),rings,10002,9,0.6451005025125628
+LithoUNet (Robust Max),rings,10003,9,0.7381074168797954
+LithoUNet (Robust Max),rings,10004,9,0.5433425797503467
+LithoUNet (Robust Max),rings,10005,9,0.6404494382022472
+LithoUNet (Robust Max),lines,10000,10,0.4774066797642436
+LithoUNet (Robust Max),lines,10001,10,0.33951571354971666
+LithoUNet (Robust Max),lines,10002,10,0.47704590818363274
+LithoUNet (Robust Max),lines,10003,10,0.591848966137249
+LithoUNet (Robust Max),lines,10004,10,0.37660485021398005
+LithoUNet (Robust Max),lines,10005,10,0.5832492431886983
+LithoUNet (Robust Max),dots,10000,10,0.2690972222222222
+LithoUNet (Robust Max),dots,10001,10,0.10945273631840796
+LithoUNet (Robust Max),dots,10002,10,0.2862098872506505
+LithoUNet (Robust Max),dots,10003,10,0.3974554707379135
+LithoUNet (Robust Max),dots,10004,10,0.17440401505646172
+LithoUNet (Robust Max),dots,10005,10,0.38873239436619716
+LithoUNet (Robust Max),rings,10000,10,0.45528948166110944
+LithoUNet (Robust Max),rings,10001,10,0.3260251725537962
+LithoUNet (Robust Max),rings,10002,10,0.531615925058548
+LithoUNet (Robust Max),rings,10003,10,0.6409714889123548
+LithoUNet (Robust Max),rings,10004,10,0.3761708505058074
+LithoUNet (Robust Max),rings,10005,10,0.4760028653295129
+LithoUNet (Robust Max),lines,10000,11,0.6975169300225733
+LithoUNet (Robust Max),lines,10001,11,0.601983880967142
+LithoUNet (Robust Max),lines,10002,11,0.6972477064220184
+LithoUNet (Robust Max),lines,10003,11,0.7712570856952318
+LithoUNet (Robust Max),lines,10004,11,0.6287492925863045
+LithoUNet (Robust Max),lines,10005,11,0.7658975801913337
+LithoUNet (Robust Max),dots,10000,11,0.5462274176408076
+LithoUNet (Robust Max),dots,10001,11,0.37888198757763975
+LithoUNet (Robust Max),dots,10002,11,0.5169230769230769
+LithoUNet (Robust Max),dots,10003,11,0.6378998189499094
+LithoUNet (Robust Max),dots,10004,11,0.4670846394984326
+LithoUNet (Robust Max),dots,10005,11,0.6482412060301508
+LithoUNet (Robust Max),rings,10000,11,0.6181818181818182
+LithoUNet (Robust Max),rings,10001,11,0.5293546821931101
+LithoUNet (Robust Max),rings,10002,11,0.6701030927835051
+LithoUNet (Robust Max),rings,10003,11,0.7694984053348797
+LithoUNet (Robust Max),rings,10004,11,0.5684444444444444
+LithoUNet (Robust Max),rings,10005,11,0.6609735269000854
+LithoUNet (Robust Max),lines,10000,12,0.4893026941362916
+LithoUNet (Robust Max),lines,10001,12,0.3475991649269311
+LithoUNet (Robust Max),lines,10002,12,0.4895245769540693
+LithoUNet (Robust Max),lines,10003,12,0.6078072583104605
+LithoUNet (Robust Max),lines,10004,12,0.385652383245065
+LithoUNet (Robust Max),lines,10005,12,0.5987685992816829
+LithoUNet (Robust Max),dots,10000,12,0.35323383084577115
+LithoUNet (Robust Max),dots,10001,12,0.18711018711018712
+LithoUNet (Robust Max),dots,10002,12,0.35856573705179284
+LithoUNet (Robust Max),dots,10003,12,0.4824561403508772
+LithoUNet (Robust Max),dots,10004,12,0.25504322766570603
+LithoUNet (Robust Max),dots,10005,12,0.4952076677316294
+LithoUNet (Robust Max),rings,10000,12,0.4830537487161931
+LithoUNet (Robust Max),rings,10001,12,0.37037037037037035
+LithoUNet (Robust Max),rings,10002,12,0.5159211523881728
+LithoUNet (Robust Max),rings,10003,12,0.6763462080631519
+LithoUNet (Robust Max),rings,10004,12,0.4164490861618799
+LithoUNet (Robust Max),rings,10005,12,0.5106029106029106
+LithoUNet (Robust Max),lines,10000,13,0.7203155818540434
+LithoUNet (Robust Max),lines,10001,13,0.6911281489594743
+LithoUNet (Robust Max),lines,10002,13,0.7240272763738468
+LithoUNet (Robust Max),lines,10003,13,0.7756506132216572
+LithoUNet (Robust Max),lines,10004,13,0.6733716475095786
+LithoUNet (Robust Max),lines,10005,13,0.7904811174340404
+LithoUNet (Robust Max),dots,10000,13,0.423963133640553
+LithoUNet (Robust Max),dots,10001,13,0.24773960216998192
+LithoUNet (Robust Max),dots,10002,13,0.42830882352941174
+LithoUNet (Robust Max),dots,10003,13,0.5238600212089077
+LithoUNet (Robust Max),dots,10004,13,0.36595174262734587
+LithoUNet (Robust Max),dots,10005,13,0.5543964232488823
+LithoUNet (Robust Max),rings,10000,13,0.5651266766020865
+LithoUNet (Robust Max),rings,10001,13,0.4580212849822625
+LithoUNet (Robust Max),rings,10002,13,0.619234543670265
+LithoUNet (Robust Max),rings,10003,13,0.7219873150105708
+LithoUNet (Robust Max),rings,10004,13,0.4837074583635047
+LithoUNet (Robust Max),rings,10005,13,0.5858585858585859
+LithoUNet (Robust Max),lines,10000,14,0.47912524850894633
+LithoUNet (Robust Max),lines,10001,14,0.32809871003925967
+LithoUNet (Robust Max),lines,10002,14,0.47878787878787876
+LithoUNet (Robust Max),lines,10003,14,0.5941941336558815
+LithoUNet (Robust Max),lines,10004,14,0.3764591439688716
+LithoUNet (Robust Max),lines,10005,14,0.5855397148676171
+LithoUNet (Robust Max),dots,10000,14,0.220231822971549
+LithoUNet (Robust Max),dots,10001,14,0.005633802816901409
+LithoUNet (Robust Max),dots,10002,14,0.22573839662447256
+LithoUNet (Robust Max),dots,10003,14,0.37717818999437885
+LithoUNet (Robust Max),dots,10004,14,0.07557117750439367
+LithoUNet (Robust Max),dots,10005,14,0.3944099378881988
+LithoUNet (Robust Max),rings,10000,14,0.42665816326530615
+LithoUNet (Robust Max),rings,10001,14,0.29981114258734654
+LithoUNet (Robust Max),rings,10002,14,0.49653499653499655
+LithoUNet (Robust Max),rings,10003,14,0.6501489304088817
+LithoUNet (Robust Max),rings,10004,14,0.33986371379897784
+LithoUNet (Robust Max),rings,10005,14,0.45476673427991887
+LithoUNet (Robust Max),lines,10000,15,0.6975169300225733
+LithoUNet (Robust Max),lines,10001,15,0.601983880967142
+LithoUNet (Robust Max),lines,10002,15,0.6972477064220184
+LithoUNet (Robust Max),lines,10003,15,0.7712570856952318
+LithoUNet (Robust Max),lines,10004,15,0.6287492925863045
+LithoUNet (Robust Max),lines,10005,15,0.7658975801913337
+LithoUNet (Robust Max),dots,10000,15,0.527389903329753
+LithoUNet (Robust Max),dots,10001,15,0.3862212943632568
+LithoUNet (Robust Max),dots,10002,15,0.5474372955288986
+LithoUNet (Robust Max),dots,10003,15,0.6384662203286671
+LithoUNet (Robust Max),dots,10004,15,0.4391371340523883
+LithoUNet (Robust Max),dots,10005,15,0.6291390728476821
+LithoUNet (Robust Max),rings,10000,15,0.6178571428571429
+LithoUNet (Robust Max),rings,10001,15,0.5383104125736738
+LithoUNet (Robust Max),rings,10002,15,0.666920731707317
+LithoUNet (Robust Max),rings,10003,15,0.768762677484787
+LithoUNet (Robust Max),rings,10004,15,0.5687416032243618
+LithoUNet (Robust Max),rings,10005,15,0.6579846285226302
+UnrolledILT-6 (Univ Robust),lines,10000,0,0.96875
+UnrolledILT-6 (Univ Robust),lines,10001,0,0.9681093394077449
+UnrolledILT-6 (Univ Robust),lines,10002,0,0.9506493506493506
+UnrolledILT-6 (Univ Robust),lines,10003,0,0.82297845769591
+UnrolledILT-6 (Univ Robust),lines,10004,0,0.9686648501362398
+UnrolledILT-6 (Univ Robust),lines,10005,0,0.9682044887780549
+UnrolledILT-6 (Univ Robust),dots,10000,0,0.6475507765830346
+UnrolledILT-6 (Univ Robust),dots,10001,0,0.4811083123425693
+UnrolledILT-6 (Univ Robust),dots,10002,0,0.6398559423769508
+UnrolledILT-6 (Univ Robust),dots,10003,0,0.7353865493400377
+UnrolledILT-6 (Univ Robust),dots,10004,0,0.5952813067150635
+UnrolledILT-6 (Univ Robust),dots,10005,0,0.7526690391459074
+UnrolledILT-6 (Univ Robust),rings,10000,0,0.6493425172197871
+UnrolledILT-6 (Univ Robust),rings,10001,0,0.5800904977375566
+UnrolledILT-6 (Univ Robust),rings,10002,0,0.6953098254022595
+UnrolledILT-6 (Univ Robust),rings,10003,0,0.7852998065764023
+UnrolledILT-6 (Univ Robust),rings,10004,0,0.613784665579119
+UnrolledILT-6 (Univ Robust),rings,10005,0,0.6931601069927398
+UnrolledILT-6 (Univ Robust),lines,10000,1,0.6762749445676275
+UnrolledILT-6 (Univ Robust),lines,10001,1,0.583941605839416
+UnrolledILT-6 (Univ Robust),lines,10002,1,0.6756756756756757
+UnrolledILT-6 (Univ Robust),lines,10003,1,0.747051114023591
+UnrolledILT-6 (Univ Robust),lines,10004,1,0.61
+UnrolledILT-6 (Univ Robust),lines,10005,1,0.7422566371681416
+UnrolledILT-6 (Univ Robust),dots,10000,1,0.36345776031434185
+UnrolledILT-6 (Univ Robust),dots,10001,1,0.1903914590747331
+UnrolledILT-6 (Univ Robust),dots,10002,1,0.3647175421209118
+UnrolledILT-6 (Univ Robust),dots,10003,1,0.4874041621029573
+UnrolledILT-6 (Univ Robust),dots,10004,1,0.2726027397260274
+UnrolledILT-6 (Univ Robust),dots,10005,1,0.4908256880733945
+UnrolledILT-6 (Univ Robust),rings,10000,1,0.5129198966408268
+UnrolledILT-6 (Univ Robust),rings,10001,1,0.3985287754218953
+UnrolledILT-6 (Univ Robust),rings,10002,1,0.5769899200556134
+UnrolledILT-6 (Univ Robust),rings,10003,1,0.6964088397790055
+UnrolledILT-6 (Univ Robust),rings,10004,1,0.43953858392999207
+UnrolledILT-6 (Univ Robust),rings,10005,1,0.5357826253348641
+UnrolledILT-6 (Univ Robust),lines,10000,2,0.6762749445676275
+UnrolledILT-6 (Univ Robust),lines,10001,2,0.583941605839416
+UnrolledILT-6 (Univ Robust),lines,10002,2,0.6756756756756757
+UnrolledILT-6 (Univ Robust),lines,10003,2,0.747051114023591
+UnrolledILT-6 (Univ Robust),lines,10004,2,0.61
+UnrolledILT-6 (Univ Robust),lines,10005,2,0.7422566371681416
+UnrolledILT-6 (Univ Robust),dots,10000,2,0.3671875
+UnrolledILT-6 (Univ Robust),dots,10001,2,0.1855123674911661
+UnrolledILT-6 (Univ Robust),dots,10002,2,0.3625615763546798
+UnrolledILT-6 (Univ Robust),dots,10003,2,0.4899292324442025
+UnrolledILT-6 (Univ Robust),dots,10004,2,0.28493150684931506
+UnrolledILT-6 (Univ Robust),dots,10005,2,0.4984567901234568
+UnrolledILT-6 (Univ Robust),rings,10000,2,0.5042706964520368
+UnrolledILT-6 (Univ Robust),rings,10001,2,0.39472546476437526
+UnrolledILT-6 (Univ Robust),rings,10002,2,0.5310592459605027
+UnrolledILT-6 (Univ Robust),rings,10003,2,0.6915992185319565
+UnrolledILT-6 (Univ Robust),rings,10004,2,0.43835068054443554
+UnrolledILT-6 (Univ Robust),rings,10005,2,0.5204359673024523
+UnrolledILT-6 (Univ Robust),lines,10000,3,0.4891089108910891
+UnrolledILT-6 (Univ Robust),lines,10001,3,0.345100105374078
+UnrolledILT-6 (Univ Robust),lines,10002,3,0.48893360160965793
+UnrolledILT-6 (Univ Robust),lines,10003,3,0.6077481840193705
+UnrolledILT-6 (Univ Robust),lines,10004,3,0.38461538461538464
+UnrolledILT-6 (Univ Robust),lines,10005,3,0.5985736118186449
+UnrolledILT-6 (Univ Robust),dots,10000,3,0.322435174746336
+UnrolledILT-6 (Univ Robust),dots,10001,3,0.06179775280898876
+UnrolledILT-6 (Univ Robust),dots,10002,3,0.32608695652173914
+UnrolledILT-6 (Univ Robust),dots,10003,3,0.48547486033519555
+UnrolledILT-6 (Univ Robust),dots,10004,3,0.1724770642201835
+UnrolledILT-6 (Univ Robust),dots,10005,3,0.4889937106918239
+UnrolledILT-6 (Univ Robust),rings,10000,3,0.5348480196499846
+UnrolledILT-6 (Univ Robust),rings,10001,3,0.38963963963963966
+UnrolledILT-6 (Univ Robust),rings,10002,3,0.5945856718388908
+UnrolledILT-6 (Univ Robust),rings,10003,3,0.7027245751281359
+UnrolledILT-6 (Univ Robust),rings,10004,3,0.433841218925421
+UnrolledILT-6 (Univ Robust),rings,10005,3,0.553150367220719
+UnrolledILT-6 (Univ Robust),lines,10000,4,0.4774066797642436
+UnrolledILT-6 (Univ Robust),lines,10001,4,0.3395252837977296
+UnrolledILT-6 (Univ Robust),lines,10002,4,0.47704590818363274
+UnrolledILT-6 (Univ Robust),lines,10003,4,0.559132929550526
+UnrolledILT-6 (Univ Robust),lines,10004,4,0.37690839694656486
+UnrolledILT-6 (Univ Robust),lines,10005,4,0.5540748334187596
+UnrolledILT-6 (Univ Robust),dots,10000,4,0.255358807082945
+UnrolledILT-6 (Univ Robust),dots,10001,4,0.10945273631840796
+UnrolledILT-6 (Univ Robust),dots,10002,4,0.2554399243140965
+UnrolledILT-6 (Univ Robust),dots,10003,4,0.37354731599335916
+UnrolledILT-6 (Univ Robust),dots,10004,4,0.17834394904458598
+UnrolledILT-6 (Univ Robust),dots,10005,4,0.3899848254931715
+UnrolledILT-6 (Univ Robust),rings,10000,4,0.37792075855062646
+UnrolledILT-6 (Univ Robust),rings,10001,4,0.2921550946798918
+UnrolledILT-6 (Univ Robust),rings,10002,4,0.40227703984819735
+UnrolledILT-6 (Univ Robust),rings,10003,4,0.5163028069180606
+UnrolledILT-6 (Univ Robust),rings,10004,4,0.33056822895064286
+UnrolledILT-6 (Univ Robust),rings,10005,4,0.3656983684838838
+UnrolledILT-6 (Univ Robust),lines,10000,5,0.6975169300225733
+UnrolledILT-6 (Univ Robust),lines,10001,5,0.6012422360248447
+UnrolledILT-6 (Univ Robust),lines,10002,5,0.6972477064220184
+UnrolledILT-6 (Univ Robust),lines,10003,5,0.7712570856952318
+UnrolledILT-6 (Univ Robust),lines,10004,5,0.6287492925863045
+UnrolledILT-6 (Univ Robust),lines,10005,5,0.7658975801913337
+UnrolledILT-6 (Univ Robust),dots,10000,5,0.5342960288808665
+UnrolledILT-6 (Univ Robust),dots,10001,5,0.2318840579710145
+UnrolledILT-6 (Univ Robust),dots,10002,5,0.4957472660996355
+UnrolledILT-6 (Univ Robust),dots,10003,5,0.6369230769230769
+UnrolledILT-6 (Univ Robust),dots,10004,5,0.37153419593345655
+UnrolledILT-6 (Univ Robust),dots,10005,5,0.6408934707903781
+UnrolledILT-6 (Univ Robust),rings,10000,5,0.6242584047462096
+UnrolledILT-6 (Univ Robust),rings,10001,5,0.5198643410852714
+UnrolledILT-6 (Univ Robust),rings,10002,5,0.6582278481012658
+UnrolledILT-6 (Univ Robust),rings,10003,5,0.7565752658086178
+UnrolledILT-6 (Univ Robust),rings,10004,5,0.565520243796256
+UnrolledILT-6 (Univ Robust),rings,10005,5,0.6598611678236015
+UnrolledILT-6 (Univ Robust),lines,10000,6,0.47911077041011885
+UnrolledILT-6 (Univ Robust),lines,10001,6,0.3614103819784525
+UnrolledILT-6 (Univ Robust),lines,10002,6,0.4793452844894778
+UnrolledILT-6 (Univ Robust),lines,10003,6,0.5921985815602837
+UnrolledILT-6 (Univ Robust),lines,10004,6,0.3800652072659525
+UnrolledILT-6 (Univ Robust),lines,10005,6,0.584868093578895
+UnrolledILT-6 (Univ Robust),dots,10000,6,0.2939244663382594
+UnrolledILT-6 (Univ Robust),dots,10001,6,0.13986013986013987
+UnrolledILT-6 (Univ Robust),dots,10002,6,0.28417564208782103
+UnrolledILT-6 (Univ Robust),dots,10003,6,0.4119980168567179
+UnrolledILT-6 (Univ Robust),dots,10004,6,0.19414316702819956
+UnrolledILT-6 (Univ Robust),dots,10005,6,0.4095890410958904
+UnrolledILT-6 (Univ Robust),rings,10000,6,0.4586247086247086
+UnrolledILT-6 (Univ Robust),rings,10001,6,0.3319470699432892
+UnrolledILT-6 (Univ Robust),rings,10002,6,0.5200626959247648
+UnrolledILT-6 (Univ Robust),rings,10003,6,0.6431372549019608
+UnrolledILT-6 (Univ Robust),rings,10004,6,0.37229588276343334
+UnrolledILT-6 (Univ Robust),rings,10005,6,0.47448641484426773
+UnrolledILT-6 (Univ Robust),lines,10000,7,0.6762749445676275
+UnrolledILT-6 (Univ Robust),lines,10001,7,0.5852923447860157
+UnrolledILT-6 (Univ Robust),lines,10002,7,0.6756756756756757
+UnrolledILT-6 (Univ Robust),lines,10003,7,0.747051114023591
+UnrolledILT-6 (Univ Robust),lines,10004,7,0.6115107913669064
+UnrolledILT-6 (Univ Robust),lines,10005,7,0.7422566371681416
+UnrolledILT-6 (Univ Robust),dots,10000,7,0.3768796992481203
+UnrolledILT-6 (Univ Robust),dots,10001,7,0.24152542372881355
+UnrolledILT-6 (Univ Robust),dots,10002,7,0.38468720821662
+UnrolledILT-6 (Univ Robust),dots,10003,7,0.49117971334068355
+UnrolledILT-6 (Univ Robust),dots,10004,7,0.2937062937062937
+UnrolledILT-6 (Univ Robust),dots,10005,7,0.49691358024691357
+UnrolledILT-6 (Univ Robust),rings,10000,7,0.49076871433366903
+UnrolledILT-6 (Univ Robust),rings,10001,7,0.3931182795698925
+UnrolledILT-6 (Univ Robust),rings,10002,7,0.5195936139332366
+UnrolledILT-6 (Univ Robust),rings,10003,7,0.6443804034582132
+UnrolledILT-6 (Univ Robust),rings,10004,7,0.429140127388535
+UnrolledILT-6 (Univ Robust),rings,10005,7,0.4990526714664646
+UnrolledILT-6 (Univ Robust),lines,10000,8,0.9685863874345549
+UnrolledILT-6 (Univ Robust),lines,10001,8,0.9680608365019011
+UnrolledILT-6 (Univ Robust),lines,10002,8,0.9680851063829787
+UnrolledILT-6 (Univ Robust),lines,10003,8,0.9681363467951093
+UnrolledILT-6 (Univ Robust),lines,10004,8,0.9685362517099864
+UnrolledILT-6 (Univ Robust),lines,10005,8,0.9686323713927227
+UnrolledILT-6 (Univ Robust),dots,10000,8,0.6457564575645757
+UnrolledILT-6 (Univ Robust),dots,10001,8,0.5264367816091954
+UnrolledILT-6 (Univ Robust),dots,10002,8,0.622360248447205
+UnrolledILT-6 (Univ Robust),dots,10003,8,0.7056833558863329
+UnrolledILT-6 (Univ Robust),dots,10004,8,0.602112676056338
+UnrolledILT-6 (Univ Robust),dots,10005,8,0.731203007518797
+UnrolledILT-6 (Univ Robust),rings,10000,8,0.6694477552642034
+UnrolledILT-6 (Univ Robust),rings,10001,8,0.5753946652150245
+UnrolledILT-6 (Univ Robust),rings,10002,8,0.6835610401057735
+UnrolledILT-6 (Univ Robust),rings,10003,8,0.7850891410048623
+UnrolledILT-6 (Univ Robust),rings,10004,8,0.6072834645669292
+UnrolledILT-6 (Univ Robust),rings,10005,8,0.7151807228915663
+UnrolledILT-6 (Univ Robust),lines,10000,9,0.7397151898734177
+UnrolledILT-6 (Univ Robust),lines,10001,9,0.8125
+UnrolledILT-6 (Univ Robust),lines,10002,9,0.7371794871794872
+UnrolledILT-6 (Univ Robust),lines,10003,9,0.7941176470588235
+UnrolledILT-6 (Univ Robust),lines,10004,9,0.7791780821917809
+UnrolledILT-6 (Univ Robust),lines,10005,9,0.7942073170731707
+UnrolledILT-6 (Univ Robust),dots,10000,9,0.6491017964071857
+UnrolledILT-6 (Univ Robust),dots,10001,9,0.40431266846361186
+UnrolledILT-6 (Univ Robust),dots,10002,9,0.6361474435196195
+UnrolledILT-6 (Univ Robust),dots,10003,9,0.7288235294117648
+UnrolledILT-6 (Univ Robust),dots,10004,9,0.5936920222634509
+UnrolledILT-6 (Univ Robust),dots,10005,9,0.7457627118644068
+UnrolledILT-6 (Univ Robust),rings,10000,9,0.6186019303890027
+UnrolledILT-6 (Univ Robust),rings,10001,9,0.5314822057098162
+UnrolledILT-6 (Univ Robust),rings,10002,9,0.6442910915934755
+UnrolledILT-6 (Univ Robust),rings,10003,9,0.7465629053177691
+UnrolledILT-6 (Univ Robust),rings,10004,9,0.5537160972173301
+UnrolledILT-6 (Univ Robust),rings,10005,9,0.65900107797341
+UnrolledILT-6 (Univ Robust),lines,10000,10,0.4765625
+UnrolledILT-6 (Univ Robust),lines,10001,10,0.3395061728395062
+UnrolledILT-6 (Univ Robust),lines,10002,10,0.47619047619047616
+UnrolledILT-6 (Univ Robust),lines,10003,10,0.5906921241050119
+UnrolledILT-6 (Univ Robust),lines,10004,10,0.37624703087885986
+UnrolledILT-6 (Univ Robust),lines,10005,10,0.5821195379206429
+UnrolledILT-6 (Univ Robust),dots,10000,10,0.26513761467889907
+UnrolledILT-6 (Univ Robust),dots,10001,10,0.10350584307178631
+UnrolledILT-6 (Univ Robust),dots,10002,10,0.27069767441860465
+UnrolledILT-6 (Univ Robust),dots,10003,10,0.38900414937759337
+UnrolledILT-6 (Univ Robust),dots,10004,10,0.17774936061381075
+UnrolledILT-6 (Univ Robust),dots,10005,10,0.3935860058309038
+UnrolledILT-6 (Univ Robust),rings,10000,10,0.4225438866646135
+UnrolledILT-6 (Univ Robust),rings,10001,10,0.3250414593698176
+UnrolledILT-6 (Univ Robust),rings,10002,10,0.49099558273870203
+UnrolledILT-6 (Univ Robust),rings,10003,10,0.6373361861460284
+UnrolledILT-6 (Univ Robust),rings,10004,10,0.3550340651021953
+UnrolledILT-6 (Univ Robust),rings,10005,10,0.4314013206162876
+UnrolledILT-6 (Univ Robust),lines,10000,11,0.6975169300225733
+UnrolledILT-6 (Univ Robust),lines,10001,11,0.6017316017316018
+UnrolledILT-6 (Univ Robust),lines,10002,11,0.6972477064220184
+UnrolledILT-6 (Univ Robust),lines,10003,11,0.7712570856952318
+UnrolledILT-6 (Univ Robust),lines,10004,11,0.6287492925863045
+UnrolledILT-6 (Univ Robust),lines,10005,11,0.7658975801913337
+UnrolledILT-6 (Univ Robust),dots,10000,11,0.5358744394618834
+UnrolledILT-6 (Univ Robust),dots,10001,11,0.3836477987421384
+UnrolledILT-6 (Univ Robust),dots,10002,11,0.5469988674971688
+UnrolledILT-6 (Univ Robust),dots,10003,11,0.6369230769230769
+UnrolledILT-6 (Univ Robust),dots,10004,11,0.45110410094637227
+UnrolledILT-6 (Univ Robust),dots,10005,11,0.6346483704974271
+UnrolledILT-6 (Univ Robust),rings,10000,11,0.6164874551971327
+UnrolledILT-6 (Univ Robust),rings,10001,11,0.5149583128984796
+UnrolledILT-6 (Univ Robust),rings,10002,11,0.6602589250686544
+UnrolledILT-6 (Univ Robust),rings,10003,11,0.767682746374667
+UnrolledILT-6 (Univ Robust),rings,10004,11,0.5517551755175517
+UnrolledILT-6 (Univ Robust),rings,10005,11,0.6569817866435386
+UnrolledILT-6 (Univ Robust),lines,10000,12,0.4891089108910891
+UnrolledILT-6 (Univ Robust),lines,10001,12,0.34796238244514105
+UnrolledILT-6 (Univ Robust),lines,10002,12,0.48893360160965793
+UnrolledILT-6 (Univ Robust),lines,10003,12,0.6077481840193705
+UnrolledILT-6 (Univ Robust),lines,10004,12,0.385652383245065
+UnrolledILT-6 (Univ Robust),lines,10005,12,0.5985736118186449
+UnrolledILT-6 (Univ Robust),dots,10000,12,0.3303769401330377
+UnrolledILT-6 (Univ Robust),dots,10001,12,0.1696035242290749
+UnrolledILT-6 (Univ Robust),dots,10002,12,0.3280363223609535
+UnrolledILT-6 (Univ Robust),dots,10003,12,0.4700906344410876
+UnrolledILT-6 (Univ Robust),dots,10004,12,0.2703125
+UnrolledILT-6 (Univ Robust),dots,10005,12,0.46488294314381273
+UnrolledILT-6 (Univ Robust),rings,10000,12,0.48148148148148145
+UnrolledILT-6 (Univ Robust),rings,10001,12,0.35791015625
+UnrolledILT-6 (Univ Robust),rings,10002,12,0.5245458059528412
+UnrolledILT-6 (Univ Robust),rings,10003,12,0.6351508120649652
+UnrolledILT-6 (Univ Robust),rings,10004,12,0.3949579831932773
+UnrolledILT-6 (Univ Robust),rings,10005,12,0.4729965156794425
+UnrolledILT-6 (Univ Robust),lines,10000,13,0.9250879839115134
+UnrolledILT-6 (Univ Robust),lines,10001,13,0.9362017804154302
+UnrolledILT-6 (Univ Robust),lines,10002,13,0.9206510681586979
+UnrolledILT-6 (Univ Robust),lines,10003,13,0.9153439153439153
+UnrolledILT-6 (Univ Robust),lines,10004,13,0.9379586390927285
+UnrolledILT-6 (Univ Robust),lines,10005,13,0.937041564792176
+UnrolledILT-6 (Univ Robust),dots,10000,13,0.4134520276953511
+UnrolledILT-6 (Univ Robust),dots,10001,13,0.23800738007380073
+UnrolledILT-6 (Univ Robust),dots,10002,13,0.40521564694082246
+UnrolledILT-6 (Univ Robust),dots,10003,13,0.5315560391730142
+UnrolledILT-6 (Univ Robust),dots,10004,13,0.3473227206946454
+UnrolledILT-6 (Univ Robust),dots,10005,13,0.5455950540958269
+UnrolledILT-6 (Univ Robust),rings,10000,13,0.5646916565900847
+UnrolledILT-6 (Univ Robust),rings,10001,13,0.4451345755693582
+UnrolledILT-6 (Univ Robust),rings,10002,13,0.622091117666339
+UnrolledILT-6 (Univ Robust),rings,10003,13,0.7284319045035269
+UnrolledILT-6 (Univ Robust),rings,10004,13,0.4823175319789315
+UnrolledILT-6 (Univ Robust),rings,10005,13,0.5879797248370746
+UnrolledILT-6 (Univ Robust),lines,10000,14,0.47912524850894633
+UnrolledILT-6 (Univ Robust),lines,10001,14,0.2824519230769231
+UnrolledILT-6 (Univ Robust),lines,10002,14,0.47878787878787876
+UnrolledILT-6 (Univ Robust),lines,10003,14,0.5941941336558815
+UnrolledILT-6 (Univ Robust),lines,10004,14,0.33883445074780816
+UnrolledILT-6 (Univ Robust),lines,10005,14,0.5855397148676171
+UnrolledILT-6 (Univ Robust),dots,10000,14,0.18129988597491448
+UnrolledILT-6 (Univ Robust),dots,10001,14,0.0
+UnrolledILT-6 (Univ Robust),dots,10002,14,0.17451205510907003
+UnrolledILT-6 (Univ Robust),dots,10003,14,0.3710511200459506
+UnrolledILT-6 (Univ Robust),dots,10004,14,0.06801470588235294
+UnrolledILT-6 (Univ Robust),dots,10005,14,0.3717948717948718
+UnrolledILT-6 (Univ Robust),rings,10000,14,0.41615309763217645
+UnrolledILT-6 (Univ Robust),rings,10001,14,0.27857829010566765
+UnrolledILT-6 (Univ Robust),rings,10002,14,0.4306930693069307
+UnrolledILT-6 (Univ Robust),rings,10003,14,0.6359370687275738
+UnrolledILT-6 (Univ Robust),rings,10004,14,0.31711481007255654
+UnrolledILT-6 (Univ Robust),rings,10005,14,0.4065840102607952
+UnrolledILT-6 (Univ Robust),lines,10000,15,0.6975169300225733
+UnrolledILT-6 (Univ Robust),lines,10001,15,0.601983880967142
+UnrolledILT-6 (Univ Robust),lines,10002,15,0.6972477064220184
+UnrolledILT-6 (Univ Robust),lines,10003,15,0.7712570856952318
+UnrolledILT-6 (Univ Robust),lines,10004,15,0.6287492925863045
+UnrolledILT-6 (Univ Robust),lines,10005,15,0.7658975801913337
+UnrolledILT-6 (Univ Robust),dots,10000,15,0.5316027088036117
+UnrolledILT-6 (Univ Robust),dots,10001,15,0.391304347826087
+UnrolledILT-6 (Univ Robust),dots,10002,15,0.5355504587155964
+UnrolledILT-6 (Univ Robust),dots,10003,15,0.6369230769230769
+UnrolledILT-6 (Univ Robust),dots,10004,15,0.4584717607973422
+UnrolledILT-6 (Univ Robust),dots,10005,15,0.6469565217391304
+UnrolledILT-6 (Univ Robust),rings,10000,15,0.6133428981348638
+UnrolledILT-6 (Univ Robust),rings,10001,15,0.5178217821782178
+UnrolledILT-6 (Univ Robust),rings,10002,15,0.6567398119122257
+UnrolledILT-6 (Univ Robust),rings,10003,15,0.7614273075788853
+UnrolledILT-6 (Univ Robust),rings,10004,15,0.5570135746606335
+UnrolledILT-6 (Univ Robust),rings,10005,15,0.6482127288578902
+PWO-Anchored (Balanced),lines,10000,0,0.7923404255319149
+PWO-Anchored (Balanced),lines,10001,0,0.9681093394077449
+PWO-Anchored (Balanced),lines,10002,0,0.7747671464860287
+PWO-Anchored (Balanced),lines,10003,0,0.8018181818181818
+PWO-Anchored (Balanced),lines,10004,0,0.9686648501362398
+PWO-Anchored (Balanced),lines,10005,0,0.846070460704607
+PWO-Anchored (Balanced),dots,10000,0,0.6452380952380953
+PWO-Anchored (Balanced),dots,10001,0,0.4720812182741117
+PWO-Anchored (Balanced),dots,10002,0,0.6398559423769508
+PWO-Anchored (Balanced),dots,10003,0,0.7373358348968105
+PWO-Anchored (Balanced),dots,10004,0,0.5981981981981982
+PWO-Anchored (Balanced),dots,10005,0,0.7504424778761062
+PWO-Anchored (Balanced),rings,10000,0,0.6535737282678686
+PWO-Anchored (Balanced),rings,10001,0,0.5938989513822688
+PWO-Anchored (Balanced),rings,10002,0,0.6952908587257618
+PWO-Anchored (Balanced),rings,10003,0,0.8008474576271186
+PWO-Anchored (Balanced),rings,10004,0,0.6105307145842039
+PWO-Anchored (Balanced),rings,10005,0,0.6842507645259939
+PWO-Anchored (Balanced),lines,10000,1,0.6762749445676275
+PWO-Anchored (Balanced),lines,10001,1,0.583941605839416
+PWO-Anchored (Balanced),lines,10002,1,0.6756756756756757
+PWO-Anchored (Balanced),lines,10003,1,0.747051114023591
+PWO-Anchored (Balanced),lines,10004,1,0.61
+PWO-Anchored (Balanced),lines,10005,1,0.7422566371681416
+PWO-Anchored (Balanced),dots,10000,1,0.3638151425762045
+PWO-Anchored (Balanced),dots,10001,1,0.19073083778966132
+PWO-Anchored (Balanced),dots,10002,1,0.36191425722831505
+PWO-Anchored (Balanced),dots,10003,1,0.48975069252077563
+PWO-Anchored (Balanced),dots,10004,1,0.2726027397260274
+PWO-Anchored (Balanced),dots,10005,1,0.4938461538461538
+PWO-Anchored (Balanced),rings,10000,1,0.5204865556978233
+PWO-Anchored (Balanced),rings,10001,1,0.3837316176470588
+PWO-Anchored (Balanced),rings,10002,1,0.5816857440166493
+PWO-Anchored (Balanced),rings,10003,1,0.6953405017921147
+PWO-Anchored (Balanced),rings,10004,1,0.43093465674110837
+PWO-Anchored (Balanced),rings,10005,1,0.5318007662835249
+PWO-Anchored (Balanced),lines,10000,2,0.6762749445676275
+PWO-Anchored (Balanced),lines,10001,2,0.583941605839416
+PWO-Anchored (Balanced),lines,10002,2,0.6756756756756757
+PWO-Anchored (Balanced),lines,10003,2,0.747051114023591
+PWO-Anchored (Balanced),lines,10004,2,0.61
+PWO-Anchored (Balanced),lines,10005,2,0.7422566371681416
+PWO-Anchored (Balanced),dots,10000,2,0.3662109375
+PWO-Anchored (Balanced),dots,10001,2,0.1855123674911661
+PWO-Anchored (Balanced),dots,10002,2,0.3625615763546798
+PWO-Anchored (Balanced),dots,10003,2,0.4924958310172318
+PWO-Anchored (Balanced),dots,10004,2,0.28532235939643347
+PWO-Anchored (Balanced),dots,10005,2,0.4938080495356037
+PWO-Anchored (Balanced),rings,10000,2,0.5068181818181818
+PWO-Anchored (Balanced),rings,10001,2,0.38227272727272726
+PWO-Anchored (Balanced),rings,10002,2,0.5335714285714286
+PWO-Anchored (Balanced),rings,10003,2,0.6905817174515235
+PWO-Anchored (Balanced),rings,10004,2,0.43088418430884184
+PWO-Anchored (Balanced),rings,10005,2,0.5214174454828661
+PWO-Anchored (Balanced),lines,10000,3,0.4891089108910891
+PWO-Anchored (Balanced),lines,10001,3,0.32537960954446854
+PWO-Anchored (Balanced),lines,10002,3,0.48893360160965793
+PWO-Anchored (Balanced),lines,10003,3,0.6176991150442478
+PWO-Anchored (Balanced),lines,10004,3,0.38461538461538464
+PWO-Anchored (Balanced),lines,10005,3,0.5985736118186449
+PWO-Anchored (Balanced),dots,10000,3,0.3152542372881356
+PWO-Anchored (Balanced),dots,10001,3,0.045714285714285714
+PWO-Anchored (Balanced),dots,10002,3,0.3256880733944954
+PWO-Anchored (Balanced),dots,10003,3,0.4857462269424259
+PWO-Anchored (Balanced),dots,10004,3,0.181651376146789
+PWO-Anchored (Balanced),dots,10005,3,0.48742138364779874
+PWO-Anchored (Balanced),rings,10000,3,0.5216276834347965
+PWO-Anchored (Balanced),rings,10001,3,0.3236664940445365
+PWO-Anchored (Balanced),rings,10002,3,0.5784177654406663
+PWO-Anchored (Balanced),rings,10003,3,0.6999725500960746
+PWO-Anchored (Balanced),rings,10004,3,0.4101299865531152
+PWO-Anchored (Balanced),rings,10005,3,0.554137664346481
+PWO-Anchored (Balanced),lines,10000,4,0.4774066797642436
+PWO-Anchored (Balanced),lines,10001,4,0.3395252837977296
+PWO-Anchored (Balanced),lines,10002,4,0.47704590818363274
+PWO-Anchored (Balanced),lines,10003,4,0.5913591359135913
+PWO-Anchored (Balanced),lines,10004,4,0.37690839694656486
+PWO-Anchored (Balanced),lines,10005,4,0.5832492431886983
+PWO-Anchored (Balanced),dots,10000,4,0.258364312267658
+PWO-Anchored (Balanced),dots,10001,4,0.10613598673300166
+PWO-Anchored (Balanced),dots,10002,4,0.2656546489563567
+PWO-Anchored (Balanced),dots,10003,4,0.3770399549803039
+PWO-Anchored (Balanced),dots,10004,4,0.1770700636942675
+PWO-Anchored (Balanced),dots,10005,4,0.38837920489296635
+PWO-Anchored (Balanced),rings,10000,4,0.3348122866894198
+PWO-Anchored (Balanced),rings,10001,4,0.1814265198659646
+PWO-Anchored (Balanced),rings,10002,4,0.40403286034353997
+PWO-Anchored (Balanced),rings,10003,4,0.5275568181818182
+PWO-Anchored (Balanced),rings,10004,4,0.21676802780191137
+PWO-Anchored (Balanced),rings,10005,4,0.3680859530441703
+PWO-Anchored (Balanced),lines,10000,5,0.6975169300225733
+PWO-Anchored (Balanced),lines,10001,5,0.6012422360248447
+PWO-Anchored (Balanced),lines,10002,5,0.6972477064220184
+PWO-Anchored (Balanced),lines,10003,5,0.7718656468240771
+PWO-Anchored (Balanced),lines,10004,5,0.6287492925863045
+PWO-Anchored (Balanced),lines,10005,5,0.7658975801913337
+PWO-Anchored (Balanced),dots,10000,5,0.5367027677496992
+PWO-Anchored (Balanced),dots,10001,5,0.22514619883040934
+PWO-Anchored (Balanced),dots,10002,5,0.49696233292831105
+PWO-Anchored (Balanced),dots,10003,5,0.6369230769230769
+PWO-Anchored (Balanced),dots,10004,5,0.3664825046040516
+PWO-Anchored (Balanced),dots,10005,5,0.6426116838487973
+PWO-Anchored (Balanced),rings,10000,5,0.6263623978201635
+PWO-Anchored (Balanced),rings,10001,5,0.5022246941045606
+PWO-Anchored (Balanced),rings,10002,5,0.6797938903202061
+PWO-Anchored (Balanced),rings,10003,5,0.7662374821173105
+PWO-Anchored (Balanced),rings,10004,5,0.5572259941804074
+PWO-Anchored (Balanced),rings,10005,5,0.6553695385871784
+PWO-Anchored (Balanced),lines,10000,6,0.48091603053435117
+PWO-Anchored (Balanced),lines,10001,6,0.39665871121718377
+PWO-Anchored (Balanced),lines,10002,6,0.4806201550387597
+PWO-Anchored (Balanced),lines,10003,6,0.5949515702964485
+PWO-Anchored (Balanced),lines,10004,6,0.38425710293432697
+PWO-Anchored (Balanced),lines,10005,6,0.5873015873015873
+PWO-Anchored (Balanced),dots,10000,6,0.29517579721995096
+PWO-Anchored (Balanced),dots,10001,6,0.13986013986013987
+PWO-Anchored (Balanced),dots,10002,6,0.28500414250207123
+PWO-Anchored (Balanced),dots,10003,6,0.4125184820108428
+PWO-Anchored (Balanced),dots,10004,6,0.19330453563714903
+PWO-Anchored (Balanced),dots,10005,6,0.4106412005457026
+PWO-Anchored (Balanced),rings,10000,6,0.47797669792554703
+PWO-Anchored (Balanced),rings,10001,6,0.326225215114104
+PWO-Anchored (Balanced),rings,10002,6,0.5338299193047796
+PWO-Anchored (Balanced),rings,10003,6,0.6501175855761693
+PWO-Anchored (Balanced),rings,10004,6,0.3702674539770754
+PWO-Anchored (Balanced),rings,10005,6,0.48003992015968067
+PWO-Anchored (Balanced),lines,10000,7,0.6762749445676275
+PWO-Anchored (Balanced),lines,10001,7,0.5852923447860157
+PWO-Anchored (Balanced),lines,10002,7,0.6756756756756757
+PWO-Anchored (Balanced),lines,10003,7,0.747051114023591
+PWO-Anchored (Balanced),lines,10004,7,0.6115107913669064
+PWO-Anchored (Balanced),lines,10005,7,0.7422566371681416
+PWO-Anchored (Balanced),dots,10000,7,0.3753527751646284
+PWO-Anchored (Balanced),dots,10001,7,0.23903818953323905
+PWO-Anchored (Balanced),dots,10002,7,0.38029465930018413
+PWO-Anchored (Balanced),dots,10003,7,0.49280177187153934
+PWO-Anchored (Balanced),dots,10004,7,0.3004694835680751
+PWO-Anchored (Balanced),dots,10005,7,0.49614791987673346
+PWO-Anchored (Balanced),rings,10000,7,0.49156391953277095
+PWO-Anchored (Balanced),rings,10001,7,0.37241985068072025
+PWO-Anchored (Balanced),rings,10002,7,0.527027027027027
+PWO-Anchored (Balanced),rings,10003,7,0.6698672691330133
+PWO-Anchored (Balanced),rings,10004,7,0.4051863857374392
+PWO-Anchored (Balanced),rings,10005,7,0.5001897533206832
+PWO-Anchored (Balanced),lines,10000,8,0.9685863874345549
+PWO-Anchored (Balanced),lines,10001,8,0.9680608365019011
+PWO-Anchored (Balanced),lines,10002,8,0.9680851063829787
+PWO-Anchored (Balanced),lines,10003,8,0.9681363467951093
+PWO-Anchored (Balanced),lines,10004,8,0.9685362517099864
+PWO-Anchored (Balanced),lines,10005,8,0.9686323713927227
+PWO-Anchored (Balanced),dots,10000,8,0.646551724137931
+PWO-Anchored (Balanced),dots,10001,8,0.5277777777777778
+PWO-Anchored (Balanced),dots,10002,8,0.6282527881040892
+PWO-Anchored (Balanced),dots,10003,8,0.7113543091655267
+PWO-Anchored (Balanced),dots,10004,8,0.5901060070671378
+PWO-Anchored (Balanced),dots,10005,8,0.7303370786516854
+PWO-Anchored (Balanced),rings,10000,8,0.6597476597476597
+PWO-Anchored (Balanced),rings,10001,8,0.5765009683666882
+PWO-Anchored (Balanced),rings,10002,8,0.6545293072824157
+PWO-Anchored (Balanced),rings,10003,8,0.8029032258064516
+PWO-Anchored (Balanced),rings,10004,8,0.6185037121644774
+PWO-Anchored (Balanced),rings,10005,8,0.7157287157287158
+PWO-Anchored (Balanced),lines,10000,9,0.7397151898734177
+PWO-Anchored (Balanced),lines,10001,9,0.7197740112994351
+PWO-Anchored (Balanced),lines,10002,9,0.7371794871794872
+PWO-Anchored (Balanced),lines,10003,9,0.7955635491606715
+PWO-Anchored (Balanced),lines,10004,9,0.7203647416413373
+PWO-Anchored (Balanced),lines,10005,9,0.7946110828673106
+PWO-Anchored (Balanced),dots,10000,9,0.6464285714285715
+PWO-Anchored (Balanced),dots,10001,9,0.4081081081081081
+PWO-Anchored (Balanced),dots,10002,9,0.6398559423769508
+PWO-Anchored (Balanced),dots,10003,9,0.7288235294117648
+PWO-Anchored (Balanced),dots,10004,9,0.5934065934065934
+PWO-Anchored (Balanced),dots,10005,9,0.7411167512690355
+PWO-Anchored (Balanced),rings,10000,9,0.6294385432473445
+PWO-Anchored (Balanced),rings,10001,9,0.5388751033912325
+PWO-Anchored (Balanced),rings,10002,9,0.6475095785440613
+PWO-Anchored (Balanced),rings,10003,9,0.7648801508214382
+PWO-Anchored (Balanced),rings,10004,9,0.5591748099891423
+PWO-Anchored (Balanced),rings,10005,9,0.6553345388788426
+PWO-Anchored (Balanced),lines,10000,10,0.4765625
+PWO-Anchored (Balanced),lines,10001,10,0.33916623777663407
+PWO-Anchored (Balanced),lines,10002,10,0.47619047619047616
+PWO-Anchored (Balanced),lines,10003,10,0.5906921241050119
+PWO-Anchored (Balanced),lines,10004,10,0.37672209026128267
+PWO-Anchored (Balanced),lines,10005,10,0.5821195379206429
+PWO-Anchored (Balanced),dots,10000,10,0.26538108356290174
+PWO-Anchored (Balanced),dots,10001,10,0.10217755443886097
+PWO-Anchored (Balanced),dots,10002,10,0.27069767441860465
+PWO-Anchored (Balanced),dots,10003,10,0.38860103626943004
+PWO-Anchored (Balanced),dots,10004,10,0.1770700636942675
+PWO-Anchored (Balanced),dots,10005,10,0.39737991266375544
+PWO-Anchored (Balanced),rings,10000,10,0.4262751159196291
+PWO-Anchored (Balanced),rings,10001,10,0.274032187907786
+PWO-Anchored (Balanced),rings,10002,10,0.48415672913117547
+PWO-Anchored (Balanced),rings,10003,10,0.6451612903225806
+PWO-Anchored (Balanced),rings,10004,10,0.32163973196689005
+PWO-Anchored (Balanced),rings,10005,10,0.4371785451873622
+PWO-Anchored (Balanced),lines,10000,11,0.6975169300225733
+PWO-Anchored (Balanced),lines,10001,11,0.601983880967142
+PWO-Anchored (Balanced),lines,10002,11,0.6972477064220184
+PWO-Anchored (Balanced),lines,10003,11,0.7712570856952318
+PWO-Anchored (Balanced),lines,10004,11,0.6287492925863045
+PWO-Anchored (Balanced),lines,10005,11,0.7658975801913337
+PWO-Anchored (Balanced),dots,10000,11,0.5358744394618834
+PWO-Anchored (Balanced),dots,10001,11,0.38526315789473686
+PWO-Anchored (Balanced),dots,10002,11,0.5469988674971688
+PWO-Anchored (Balanced),dots,10003,11,0.6369230769230769
+PWO-Anchored (Balanced),dots,10004,11,0.4482758620689655
+PWO-Anchored (Balanced),dots,10005,11,0.6363636363636364
+PWO-Anchored (Balanced),rings,10000,11,0.6136445242369838
+PWO-Anchored (Balanced),rings,10001,11,0.5249315068493151
+PWO-Anchored (Balanced),rings,10002,11,0.6577916992952232
+PWO-Anchored (Balanced),rings,10003,11,0.7630805408583187
+PWO-Anchored (Balanced),rings,10004,11,0.568560235063663
+PWO-Anchored (Balanced),rings,10005,11,0.657516339869281
+PWO-Anchored (Balanced),lines,10000,12,0.4891089108910891
+PWO-Anchored (Balanced),lines,10001,12,0.3301282051282051
+PWO-Anchored (Balanced),lines,10002,12,0.48893360160965793
+PWO-Anchored (Balanced),lines,10003,12,0.6077481840193705
+PWO-Anchored (Balanced),lines,10004,12,0.385652383245065
+PWO-Anchored (Balanced),lines,10005,12,0.5985736118186449
+PWO-Anchored (Balanced),dots,10000,12,0.3263041065482797
+PWO-Anchored (Balanced),dots,10001,12,0.15625
+PWO-Anchored (Balanced),dots,10002,12,0.32840909090909093
+PWO-Anchored (Balanced),dots,10003,12,0.46916565900846435
+PWO-Anchored (Balanced),dots,10004,12,0.2645161290322581
+PWO-Anchored (Balanced),dots,10005,12,0.4664429530201342
+PWO-Anchored (Balanced),rings,10000,12,0.4558932542624166
+PWO-Anchored (Balanced),rings,10001,12,0.1892361111111111
+PWO-Anchored (Balanced),rings,10002,12,0.47709768950141873
+PWO-Anchored (Balanced),rings,10003,12,0.6305433186490456
+PWO-Anchored (Balanced),rings,10004,12,0.2849218356026223
+PWO-Anchored (Balanced),rings,10005,12,0.47520482966796035
+PWO-Anchored (Balanced),lines,10000,13,0.9037328094302554
+PWO-Anchored (Balanced),lines,10001,13,0.9171511627906976
+PWO-Anchored (Balanced),lines,10002,13,0.7945566286215979
+PWO-Anchored (Balanced),lines,10003,13,0.7957811066952002
+PWO-Anchored (Balanced),lines,10004,13,0.9153645833333334
+PWO-Anchored (Balanced),lines,10005,13,0.9122182680901542
+PWO-Anchored (Balanced),dots,10000,13,0.4105367793240557
+PWO-Anchored (Balanced),dots,10001,13,0.2388888888888889
+PWO-Anchored (Balanced),dots,10002,13,0.3949748743718593
+PWO-Anchored (Balanced),dots,10003,13,0.5298547606239914
+PWO-Anchored (Balanced),dots,10004,13,0.3473227206946454
+PWO-Anchored (Balanced),dots,10005,13,0.5455950540958269
+PWO-Anchored (Balanced),rings,10000,13,0.5705954573357889
+PWO-Anchored (Balanced),rings,10001,13,0.4517918088737201
+PWO-Anchored (Balanced),rings,10002,13,0.6199933796756041
+PWO-Anchored (Balanced),rings,10003,13,0.7358024691358025
+PWO-Anchored (Balanced),rings,10004,13,0.4756798161623899
+PWO-Anchored (Balanced),rings,10005,13,0.5904796511627907
+PWO-Anchored (Balanced),lines,10000,14,0.47912524850894633
+PWO-Anchored (Balanced),lines,10001,14,0.2824519230769231
+PWO-Anchored (Balanced),lines,10002,14,0.47878787878787876
+PWO-Anchored (Balanced),lines,10003,14,0.5941941336558815
+PWO-Anchored (Balanced),lines,10004,14,0.33883445074780816
+PWO-Anchored (Balanced),lines,10005,14,0.5855397148676171
+PWO-Anchored (Balanced),dots,10000,14,0.18004587155963303
+PWO-Anchored (Balanced),dots,10001,14,0.0
+PWO-Anchored (Balanced),dots,10002,14,0.17050691244239632
+PWO-Anchored (Balanced),dots,10003,14,0.3744292237442922
+PWO-Anchored (Balanced),dots,10004,14,0.0625
+PWO-Anchored (Balanced),dots,10005,14,0.3717948717948718
+PWO-Anchored (Balanced),rings,10000,14,0.37088514996342353
+PWO-Anchored (Balanced),rings,10001,14,0.017642907551164433
+PWO-Anchored (Balanced),rings,10002,14,0.40509699505515406
+PWO-Anchored (Balanced),rings,10003,14,0.6100811123986095
+PWO-Anchored (Balanced),rings,10004,14,0.11505922165820642
+PWO-Anchored (Balanced),rings,10005,14,0.40664961636828645
+PWO-Anchored (Balanced),lines,10000,15,0.6975169300225733
+PWO-Anchored (Balanced),lines,10001,15,0.601983880967142
+PWO-Anchored (Balanced),lines,10002,15,0.6972477064220184
+PWO-Anchored (Balanced),lines,10003,15,0.7712570856952318
+PWO-Anchored (Balanced),lines,10004,15,0.6287492925863045
+PWO-Anchored (Balanced),lines,10005,15,0.7658975801913337
+PWO-Anchored (Balanced),dots,10000,15,0.5415244596131968
+PWO-Anchored (Balanced),dots,10001,15,0.3847926267281106
+PWO-Anchored (Balanced),dots,10002,15,0.5523590333716916
+PWO-Anchored (Balanced),dots,10003,15,0.6369230769230769
+PWO-Anchored (Balanced),dots,10004,15,0.4623115577889447
+PWO-Anchored (Balanced),dots,10005,15,0.6469565217391304
+PWO-Anchored (Balanced),rings,10000,15,0.6075718966144885
+PWO-Anchored (Balanced),rings,10001,15,0.5014245014245015
+PWO-Anchored (Balanced),rings,10002,15,0.6556451612903226
+PWO-Anchored (Balanced),rings,10003,15,0.7627920733510796
+PWO-Anchored (Balanced),rings,10004,15,0.5566650024962556
+PWO-Anchored (Balanced),rings,10005,15,0.6481726111845002

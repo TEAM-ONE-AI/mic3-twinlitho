@@ -1,0 +1,29 @@
+{
+  "LithoUNet (Robust Max)": {
+    "reference": "PWO-Anchored (Balanced)",
+    "mean_delta_pp": 0.8635959710831079,
+    "bootstrap_95_pp": [
+      -0.3637622399899711,
+      2.1760723697683697
+    ],
+    "positive_shifts": 13
+  },
+  "UnrolledILT-6 (Diff-Physics)": {
+    "reference": "PWO-Anchored (Balanced)",
+    "mean_delta_pp": -1.2543939571316298,
+    "bootstrap_95_pp": [
+      -2.748400811528206,
+      0.0011649542739778941
+    ],
+    "positive_shifts": 3
+  },
+  "UnrolledILT-6 (Univ Robust)": {
+    "reference": "PWO-Anchored (Balanced)",
+    "mean_delta_pp": 0.7735608984332069,
+    "bootstrap_95_pp": [
+      0.09838190505739897,
+      1.6326675851120631
+    ],
+    "positive_shifts": 13
+  }
+}
