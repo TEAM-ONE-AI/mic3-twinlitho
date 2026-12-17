@@ -1,15 +1,5 @@
-"""MIC Hackathon 3 shared toolkit."""
+"""TwinLitho inverse planning, robustness and feedback experiments (MIC Hackathon 3, challenge 3.21)."""
 
 from mic3.data import resolve_data_dir
-from mic3.provenance import ProvenanceRecord, export_markdown, log_provenance
-from mic3.safety import DoseBudget, SafetyBounds, SafetyViolation
 
-__all__ = [
-    "DoseBudget",
-    "ProvenanceRecord",
-    "SafetyBounds",
-    "SafetyViolation",
-    "export_markdown",
-    "log_provenance",
-    "resolve_data_dir",
-]
+__all__ = ["resolve_data_dir"]
