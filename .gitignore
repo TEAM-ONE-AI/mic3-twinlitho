@@ -7,7 +7,6 @@ __pycache__/
 .env
 config/*.local.json
 /data
-checkpoints/
 runs/
 mlruns/
 *.dm4
@@ -18,6 +17,7 @@ mlruns/
 *.tif
 *.tiff
 *.pt
+!/checkpoints/*/best.pt
 *.pth
 *.safetensors
 *.npz
