@@ -1,0 +1,54 @@
+True / fitted core, halo, fraction
+[(1.1, np.float64(1.1)), (13.0, np.float64(13.015)), (0.18, np.float64(0.18))]
+PMMA and HSQ records: 14 5
+pmma-halo-11 double_gaussian_halo Proximity Effect p. 9-6
+pmma-halo-15 double_gaussian_halo Proximity Effect p. 9-6
+pmma-halo-20 double_gaussian_halo Proximity Effect p. 9-6
+pmma-halo-25 double_gaussian_halo Proximity Effect p. 9-6
+pmma-halo-30 double_gaussian_halo Proximity Effect p. 9-6
+pmma-halo-35 double_gaussian_halo Proximity Effect p. 9-6
+pmma-hu-methods process_context Hu et al. Methods
+pmma-hu-fig1 feature_range Hu et al. Fig. 1 caption
+pmma-hu-fig3 feature_range Hu et al. Fig. 3
+pmma-hu-fig8-6c line_dose_feature Hu et al. Fig. 8
+pmma-hu-fig8-26c line_dose_feature Hu et al. Fig. 8
+pmma-hu-fig7-4c curve_reference Hu et al. Fig. 7
+pmma-hu-fig7-22c curve_reference Hu et al. Fig. 7
+pmma-hu-fig7-42c curve_reference Hu et al. Fig. 7
+hsq-3 shot_dose_feature Grigorescu et al. Fig. 3
+hsq-8b line_dose_feature Grigorescu et al. Fig. 8b
+hsq-8d line_dose_feature Grigorescu et al. Fig. 8d
+hsq-9a line_dose_feature Grigorescu et al. Fig. 9a
+hsq-9b line_dose_feature Grigorescu et al. Fig. 9b
+30 keV halo captured by a 40 nm centered window: 3.18e-05
+PMMA cold/warm dose ratio at 10 nm: 2.727
+Largest line-edge dose mismatch factor: 1.59
+Fit hit parameter bounds: True
+Effective HSQ sigma: 20.00 nm
+Effective HSQ threshold: 1054 µC/cm²
+Held-out dot diameter along x: 0.00 nm predicted; 6.30 nm measured diameter
+Uniform {'IoU': np.float64(0.11360448807854137), 'Dice': np.float64(0.2040302267002519), 'edge_nm': 1.7945078901544653}
+Projected gradient {'IoU': np.float64(0.5448807854137447), 'Dice': np.float64(0.7054017249205629), 'edge_nm': 0.5039611374657368}
+Training including label generation: 3.73 s
+
+Held-out layouts
+Uniform        IoU 0.129  Dice 0.189  edge 2.45 nm  missing 6/12  time 0.00 ms
+Physics 35     IoU 0.320  Dice 0.416  edge 0.79 nm  missing 4/12  time 93.26 ms
+ML             IoU 0.207  Dice 0.252  edge 0.90 nm  missing 8/12  time 1.52 ms
+ML + refine 5  IoU 0.240  Dice 0.329  edge 1.15 nm  missing 4/12  time 14.85 ms
+
+Unseen bowties
+Uniform        IoU 0.652  Dice 0.789  edge 0.97 nm  missing 0/8  time 0.00 ms
+Physics 35     IoU 0.795  Dice 0.886  edge 0.54 nm  missing 0/8  time 93.27 ms
+ML             IoU 0.794  Dice 0.885  edge 0.57 nm  missing 0/8  time 1.67 ms
+ML + refine 5  IoU 0.762  Dice 0.865  edge 0.62 nm  missing 0/8  time 14.93 ms
+
+Process shift
+Uniform        IoU 0.003  Dice 0.005  edge 4.67 nm  missing 10/12  time 0.00 ms
+Physics 35     IoU 0.082  Dice 0.127  edge 1.94 nm  missing 6/12  time 93.38 ms
+ML             IoU 0.097  Dice 0.148  edge 1.49 nm  missing 8/12  time 1.54 ms
+ML + refine 5  IoU 0.069  Dice 0.105  edge 2.23 nm  missing 8/12  time 14.87 ms
+Exported benchmark.csv and bowtie_example.npz
+Planned/executed scores: [[0.7559322033898305, 0.861003861003861, 0.6296057603395497, 0.24317030110389173], [0.7559322033898305, 0.861003861003861, 0.6296057603395497, 0.24291666666666673]]
+Virtual diagnostics: {'rmse': 0.014184388517666095, 'estimated_us': 202.2, 'skipped': 6, 'clipped': 0}
+All 128 non-timing rows agree with the official CSV.

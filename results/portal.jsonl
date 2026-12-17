@@ -1,0 +1,4 @@
+{"protocol":"TwinLitho.paired-iou.v1","case_id":"57dd2592ef8f90d7","case_label":"SEM · PMMA/Si · lines / seed 2026 · 10 pA","inverse_iou":1,"virtual_iou":1,"mean_iou":1}
+{"protocol":"TwinLitho.paired-iou.v1","case_id":"9d37daeb1b123177","case_label":"SEM · PMMA/Si · dots / seed 2026 · 10 pA","inverse_iou":1,"virtual_iou":1,"mean_iou":1}
+{"protocol":"TwinLitho.paired-iou.v1","case_id":"49b1ba3d14870f90","case_label":"SEM · PMMA/Si · rings / seed 2026 · 10 pA","inverse_iou":0.8603213844252163,"virtual_iou":0.8635235732009926,"mean_iou":0.8619224788131045}
+{"protocol":"TwinLitho.paired-iou.v1","case_id":"5e2aac6a8d206ca7","case_label":"SEM · PMMA/Si · bowtie / seed 2026 · 10 pA","inverse_iou":0.9988713318284425,"virtual_iou":0.9988713318284425,"mean_iou":0.9988713318284425}

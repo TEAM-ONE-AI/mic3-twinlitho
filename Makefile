@@ -1,18 +1,37 @@
-BACKEND ?= local
-PY ?= uv run python
-export MLFLOW_EXPERIMENT_NAME ?= mic3-twinlitho
-export MLFLOW_TRACKING_URI ?= http://127.0.0.1:5000
+SHELL := /bin/bash
+.SHELLFLAGS := -eo pipefail -c
+UPSTREAM := data/vendor/TwinLitho
+REV := a38f81a28e0f599bdeae4a293a512353fcd6b4f6
+PY := .venv/bin/python
+export PYTHONPATH := $(CURDIR)/$(UPSTREAM)
+export MPLBACKEND := Agg
+export OPENBLAS_NUM_THREADS := 1
+export OMP_NUM_THREADS := 1
+export PYTHONDONTWRITEBYTECODE := 1
 
-.PHONY: test eval run sync-reqs
+.PHONY: setup test baseline eval replay
+
+setup:
+	if [ ! -d $(UPSTREAM)/.git ]; then git clone https://github.com/KenanElibol/TwinLitho.git $(UPSTREAM) && git -C $(UPSTREAM) checkout --detach $(REV); fi
+	test "$$(git -C $(UPSTREAM) rev-parse HEAD)" = "$(REV)"
+	git -C $(UPSTREAM) diff --exit-code HEAD
+	test -x $(PY) || uv venv --python 3.12
+	uv pip install --python $(PY) -r requirements.txt -e '.[dev]'
+	node --version
 
 test:
-	uv run pytest -q
+	.venv/bin/pytest -q
 
-eval:
-	$(PY) -m mic3.evals.run --output results/eval_summary.json
+baseline:
+	mkdir -p results
+	$(PY) scripts/baseline.py 2>&1 | tee results/baseline.log
 
-run:
-	@echo "Dispatching twinlitho with BACKEND=$(BACKEND) MLFLOW_EXPERIMENT_NAME=$(MLFLOW_EXPERIMENT_NAME)"
+eval: baseline
+	$(PY) scripts/v2.py | tee results/v2.log
+	node scripts/verify.cjs | tee results/portal.jsonl
+	$(PY) scripts/benchmark.py | tee results/solver.log
+	$(PY) scripts/maps.py
+	cat results/summary.csv
 
-sync-reqs:
-	uv export --no-hashes --no-dev -o requirements.txt
+replay:
+	$(PY) scripts/replay.py

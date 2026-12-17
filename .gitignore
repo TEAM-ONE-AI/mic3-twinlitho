@@ -23,3 +23,5 @@ mlruns/
 *.npz
 .DS_Store
 *.egg-info/
+
+!/results/original/*.npz
