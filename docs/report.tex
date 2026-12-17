@@ -1,0 +1,166 @@
+% TwinLitho: 2-page summary for MIC Hackathon 3, Challenge 3.21 (Team One).
+% Build:  make report   (lualatex; needs the Geist, Geist Mono and Newsreader fonts installed)
+% Figures: make figures  (scripts/make_report_figures.py; every plotted number is printed for checking)
+\documentclass[9pt]{extarticle}
+\usepackage[letterpaper,top=0.5in,bottom=0.45in,left=0.6in,right=0.6in]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{calc}
+\usepackage[hidelinks]{hyperref}
+
+% ------------------------------------------------------------ Team One tokens (Paper theme)
+\definecolor{paper}{HTML}{F4F2EC}
+\definecolor{ink}{HTML}{0E110F}
+\definecolor{inkmuted}{HTML}{565C58}
+\definecolor{rule}{HTML}{D6D2C7}
+\definecolor{green}{HTML}{1F5A3D}
+\definecolor{greentint}{HTML}{DDE7DF}
+\pagecolor{paper}
+\color{ink}
+
+\setmainfont{Geist}
+\setmathfont{Latin Modern Math}
+\newfontfamily\serif{Newsreader 16pt}
+\newcommand{\serifit}{\serif\itshape}
+\newfontfamily\mono{Geist Mono}
+\newfontfamily\monomed{Geist Mono Medium}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2.4pt}
+\setlength{\columnsep}{0.26in}
+\pagestyle{empty}
+
+\newcommand{\cornermark}{\textcolor{green}{\rule{0.7pt}{0.62em}\kern-0.7pt\rule{0.5em}{0.7pt}}}
+\newcommand{\sect}[3]{%
+  \par\vspace{4pt}%
+  {\fontsize{7}{8}\monomed\cornermark\hspace{4pt}\textcolor{green}{#1}\hspace{3pt}\textcolor{inkmuted}{— \MakeUppercase{#2}}}\par
+  \vspace{1pt}{\fontsize{12.5}{14}\serif #3}\par\vspace{1pt}}
+\newcommand{\keyresult}[1]{%
+  \par\noindent\begin{minipage}{\linewidth}\setlength{\fboxsep}{0pt}%
+  \sbox0{\colorbox{greentint}{\parbox{\linewidth-1.4pt}{\vspace{5pt}\hspace*{8pt}%
+    \parbox{\linewidth-16pt}{#1}\vspace{5pt}}}}%
+  \textcolor{green}{\rule[-\dp0]{1.4pt}{\ht0+\dp0}}\usebox0\par\nointerlineskip
+  \noindent\textcolor{green}{\rule{\linewidth}{1.4pt}}\end{minipage}\par}
+\newcommand{\figcap}[2]{{\fontsize{7.3}{9}\selectfont{\mono FIG.~#1}\hspace{5pt}\textcolor{inkmuted}{#2}\par}}
+
+\begin{document}
+\fontsize{8.3}{10.2}\selectfont
+
+% ============================================================ header
+\noindent
+\begin{minipage}[b]{0.86\textwidth}
+  {\fontsize{7}{8}\monomed\textcolor{inkmuted}{MICROSCOPY HACKATHON 3 · CHALLENGE 3.21 · TEAM ONE}}\par\vspace{5pt}
+  {\fontsize{19}{21}\serif TwinLitho: planning electron-beam doses\\[1pt] that survive the instrument}\par\vspace{5pt}
+  {\fontsize{10}{12.5}\serifit We plan doses through the challenge simulator, certify where a fixed plan must fail under process shift, and recover with one virtual measurement.}\par\vspace{4pt}
+  {\fontsize{7.3}{9}\mono\href{https://github.com/TEAM-ONE-AI/mic3-twinlitho}{\textcolor{green}{github.com/TEAM-ONE-AI/mic3-twinlitho}}}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.11\textwidth}\raggedleft
+  \includegraphics[width=0.62in]{brand/team-one-logo.png}
+\end{minipage}\par
+\vspace{6pt}{\color{rule}\rule{\textwidth}{0.5pt}}\par\vspace{6pt}
+
+\keyresult{%
+{\fontsize{7}{8}\monomed\textcolor{inkmuted}{SUMMARY}}\par\vspace{2pt}
+Electron-beam lithography (EBL) needs a dose map whose blurred exposure develops exactly the target pattern. In the TwinLitho simulator we minimise a class-balanced threshold hinge through the exact forward model and reach 99.9\% mean intersection over union (IoU) on 12 held-out layouts and 100\% on 8 unseen bowties, against 32.0\% and 79.5\% for the official baseline. Planning on the virtual instrument's dwell-time grid makes delivered dose equal planned dose on the four official v2.0 layouts. Under the public process shift the same plans fall to 18.1\%, and for a fresh sparse-dot layout we certify that no capped plan with a clean nominal background develops any target pixel. One noisy virtual measurement and a replan raise IoU from 43.6\% to 99.95\% on 8 fresh cases. All results are simulated.}
+
+\vspace{3pt}
+\begin{multicols}{2}
+
+% ============================================================ 01
+\sect{01}{Problem}{What we plan}
+In EBL a focused beam deposits charge pixel by pixel. Scattering spreads the dose, and the resist develops where the summed exposure passes a threshold. TwinLitho~[1] models this on an 80\,×\,80 grid of 0.5\,nm pixels. A dose map $d \in [0,4]$ (threshold units) is convolved with a two-Gaussian point-spread function (PSF), shifted by an integer stage drift and scaled by a process gain. Pixels with exposure $E \ge 1$ develop. The nominal process has a 1.10\,nm PSF core, gain 1 and drift (2,\,$-1$)\,px.
+
+The original benchmark reports mean IoU on three splits: 12 held-out layouts (lines, dots and rings), 8 unseen bowties, and a process shift that rescores the held-out plans with a 1.35\,nm core, gain 0.87 and drift (4,\,0)\,px. Planners see only nominal inputs. The v2.0 extension turns each dose map into a virtual scan recipe: at 10\,pA and 0.01\,µs ticks each pixel receives one of 31 dose levels. Submissions are inverse and drive JSON pairs that the challenge portal rescores.
+
+% ============================================================ 02
+\sect{02}{Method}{Planning through the simulator}
+Let $t$ be the binary target, $s_i = 2t_i - 1$, $A$ the nominal forward operator and $w_i$ half the inverse frequency of the class of pixel $i$. We solve
+\[
+\min_{0 \le d \le 4}\ \tfrac12 \sum_i w_i \max\!\big(0,\ m - s_i[(Ad)_i - 1]\big)^2 ,
+\]
+with margin $m = 0.035$. The loss vanishes once every pixel clears the threshold on its correct side by $m$, so exposure far from edges costs nothing. The exact gradient is the adjoint of the linear $A$ applied to the weighted violation. We run L-BFGS-B~[2] from $d = 1.6t$ for at most 200 iterations. Nothing is learned or tuned on test layouts.
+
+For v2.0 we keep this loss and lower $m$ to 0.015 and then 0.005 only when the continuous plan is not exact. We then round to the 31-level dwell grid (step 2/15) and run coordinate ascent on binary IoU over grid levels, so the planned dose is the delivered dose. An optional pass removes low-dwell shots only if every target pixel keeps $E \ge \min(E_0, 1/0.99)$, a 1\% gain margin.
+
+We also test robust planners. Process-window optimisation (PWO) fits one plan to a symmetric ensemble of gain, blur and drift errors. Neural planners train on 2,400 independent layouts without bowties; the main one unrolls six learned updates around the exact operators~[3]. Robust variants sample gain $\pm$15 to 20\%, core $\pm$22 to 28\% and drift $\pm$1 to 2\,px, set without reference to the public shift. Settings are frozen on separate validation layouts.
+
+% ============================================================ 03
+\sect{03}{Benchmark}{How close to exact?}
+The hinge planner is exact on all 8 bowties and averages 99.9\% on held-out layouts with no missing contours (Table~1, FIG.~1a to c). It writes more dose than the official baseline (mean 0.54 versus 0.33). The unrolled network trades 0.5 points of held-out IoU for a 6.7-fold speed-up.
+
+\end{multicols}
+
+\vspace{-2pt}
+\noindent\includegraphics[width=\textwidth]{figures/report_fig1_planning.png}\par\vspace{1pt}
+\figcap{1}{(a) Mean IoU on the three original splits; look at the gap between ours (green) and the official baselines, and at how all methods collapse under the shift. (b) Our planned dose for held-out layout rings-100 (each map spans 40\,×\,40\,nm, 0.5\,nm pixels) and (c) its developed pattern. (d, e) The official v2.0 ring after the virtual instrument rounds dwell times: the hinge plan loses pixels, the grid-aware plan is exact. Error maps: ink correct, slate missed, ochre extra.}
+\newpage
+\begin{multicols}{2}
+
+\vspace{2pt}
+{\centering\fontsize{7.4}{9.2}\selectfont
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}lcccr@{}}
+\toprule
+{\mono Method} & {\mono Held-out} & {\mono Bowties} & {\mono Shift} & {\mono ms} \\
+\midrule
+Uniform dose & 12.9 & 65.2 & 0.3 & $<$0.1 \\
+Official ML & 20.7 & 79.4 & 9.7 & 1.5 \\
+Official physics baseline & 32.0 & 79.5 & 8.2 & 93 \\
+PWO, balanced & 97.1 & 99.6 & 26.6 & 7267 \\
+Robust U-Net (max) & 91.8 & 95.4 & \textbf{30.0} & 35 \\
+Unrolled network & 99.4 & 99.9 & 21.4 & 88 \\
+\textcolor{green}{Hinge planner (ours)} & \textcolor{green}{99.9} & \textcolor{green}{100.0} & \textcolor{green}{18.1} & \textcolor{green}{583} \\
+\bottomrule
+\end{tabular}\par}
+\vspace{2pt}
+{\fontsize{7.3}{9}\selectfont{\mono TABLE 1}\hspace{5pt}\textcolor{inkmuted}{Mean IoU (\%) on the original splits ($n$ = 12, 8, 12) and planning time per held-out layout on one CPU thread (AMD EPYC 7302). Network times come from CPU rescoring, which reproduces the stored IoUs within 0.1 points.}\par}
+\vspace{3pt}
+
+On the four official v2.0 layouts the original inverse method averages 18.9\% IoU. The hinge plan delivers 96.6\%; its ring falls to 86.4\% after rounding to dwell ticks (FIG.~1d). The grid-aware planner delivers 100\% on all four with no skipped shots, a planned-versus-delivered root-mean-square error (RMSE) near $10^{-16}$ and 314\,µs mean write time after guarded pruning (335\,µs without). The portal scorer, run locally, confirms every pair. On 40 fresh v2.0 layouts it averages 99.98\% (worst 99.74\%), against 98.0\% for the hinge and 37.2\% for the original method. Exactness leaves no margin, however: a 1\% gain loss drops the exact ring to 81.8\%.
+
+% ============================================================ 04
+\sect{04}{Robustness}{Can one fixed plan survive the shift?}
+The public shift moves the drift by (+2,\,+1)\,px, widens the core by 23\% and lowers the gain by 13\%. Nominal hinge plans fall to 18.1\% IoU with 5 of 12 contours missing; rings-100 drops from 99.3\% to 0\%. Every robust method trades nominal for shifted accuracy (FIG.~2a); the best reaches 30.0\% under the shift at 91.8\% nominal. On 18 fresh layouts and 16 random shifts, it beats balanced PWO by 0.9 percentage points (pp), crossed bootstrap 95\% interval [$-$0.4, 2.2]\,pp. Neither is clearly better.
+
+Accepting nominal background errors helps little: with a 95\% nominal-IoU floor, random-shift IoU on 60 fresh layouts rises from 46.9\% to 48.1\% (+1.2\,pp, interval [0.2, 2.4]; floor chosen post hoc).
+
+Sparse features meet a hard limit. Take the fresh layout dots-52003 (60 target pixels) with a 1.32\,nm core, gain 0.86 and unchanged drift. A finite-grid dual certificate bounds the exposure of every target pixel by 0.995 for any dose in [0,\,4] that leaves the nominal background undeveloped (FIG.~2b). No such plan develops a single target pixel. Any developed target pixel needs at least 2 nominal false positives, and the best plan we found needs 9 (FIG.~2c). This holds for one layout and one stress, not for the public shift.
+
+\keyresult{%
+{\fontsize{7}{8}\monomed\textcolor{inkmuted}{KEY RESULT}}\par\vspace{2pt}
+{\fontsize{11.5}{13.5}\serif One measurement, then replan: 43.6\% $\rightarrow$ 99.95\% IoU on 8 fresh cases with hidden shifts (7 exact, 17 trials)}}
+
+% ============================================================ 05
+\sect{05}{Feedback}{Does one measurement recover?}
+A fixed plan is chosen before the process is known; feedback removes that constraint. We draw 8 fresh v2.0 layouts (two per family), each with a hidden process: a drift offset of up to $\pm$2\,px, gain in [0.85, 1.15] and core in [0.95, 1.40]\,nm. The first trial writes the nominal plan through the virtual recipe and returns its exposure map with Gaussian noise ($\sigma$ = 0.01). We fit drift by grid search, core by bounded 1D search and gain by least squares, then replan for the fitted process. Each case allows three trials.
+
+A large language model (LLM) agent (Codex; the model version is not recorded in the trace) chose a margin or the grid-aware planner for each case and decided when to stop, with a written reason per round. A fixed rule (grid-aware planner, then the narrow margin, stop at 99.9\%) saw the same data. Both raise mean IoU from 43.6\% to 99.95\% with 17 trials, and 7 of 8 cases end exact (FIG.~2d). The last ring stops at 99.6\%. The agent matches the rule but does not beat it.
+
+The fit recovers drift exactly and gain and blur to three decimals. The hidden process comes from the model family we fit, so this test does not probe model mismatch.
+
+% ============================================================ 06
+\sect{06}{Outlook}{What a real instrument needs}
+In this simulator nominal planning is close to solved; the remaining errors come from not knowing the process. A deployed planner should therefore measure before writing, for example by exposing a calibration pattern beside the field and fitting drift, gain and blur. It should plan on the tool's real dwell grid and keep a small margin, because an exact plan fails at a 1\% gain loss.
+
+A real tool adds effects outside this model, such as long-range backscatter, nonlinear resist response and beam-current drift. Next we will fit against a mismatched plant (an extra PSF component, a nonlinear resist) and tighten the 2-to-9 false-positive bracket. Testing on hardware needs matched layouts, dose maps and developed contours, which the public resist data do not yet provide.
+
+\vspace{3pt}
+{\fontsize{7}{8.6}\selectfont\color{inkmuted}%
+{\monomed REFERENCES}\par\vspace{2pt}
+[1] K.~Elibol, TwinLitho: forward, inverse and digital twin-driven electron-beam lithography, software v2.0.0, github.com/KenanElibol/TwinLitho (revision a38f81a).
+[2] R.~H.~Byrd, P.~Lu, J.~Nocedal, C.~Zhu, SIAM J.\ Sci.\ Comput.\ 16(5), 1190--1208 (1995).
+[3] V.~Monga, Y.~Li, Y.~C.~Eldar, Algorithm unrolling: interpretable, efficient deep learning for signal and image processing, arXiv:1912.10557 (2019).\par}
+
+\end{multicols}
+
+\vspace{-2pt}
+\noindent\includegraphics[width=\textwidth]{figures/report_fig2_robustness.png}\par\vspace{1pt}
+\figcap{2}{(a) Nominal versus shifted IoU on the original splits: robustness costs nominal accuracy. (b) Fresh layout dots-52003 (crop, 25\,×\,25\,nm); each target pixel is shaded by its certified exposure bound under the stress, all below 1. (c) Target pixels that can develop after the stress versus allowed nominal false positives: the bound (green, shaded region excluded) and the best plans found (ink). (d) Eight fresh feedback cases: first trial (ochre) and best trial (green); numbers give trials used.}
+
+\end{document}
